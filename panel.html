@@ -1,0 +1,46 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PEP Uruguay · Distribución institucional</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0a0c15;color:#f5f4fc;font:16px/1.5 "Segoe UI",sans-serif}main{max-width:1170px;margin:auto;padding:36px 5%}header,.row,nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:space-between}header,small,label,button{font:14px Consolas,monospace;color:#9ee7d6}header{letter-spacing:1px}h1{font-size:clamp(36px,6vw,67px);letter-spacing:-2px;margin:30px 0 0;line-height:1.1}i{font-family:Georgia;color:#bdaaff;font-weight:normal}p,footer{color:#bec4d9;max-width:850px}section{border-top:1px solid #33364b;margin:28px 0;padding-top:16px}.k{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}b{display:block;font-size:34px;color:#fff}h2{font-size:24px;margin:8px 0}input,button,select{border:1px solid #494963;border-radius:6px;padding:10px;background:#15182a;color:white;max-width:100%}button,select{cursor:pointer}button:hover{background:#343954}input[type=checkbox]{accent-color:#85dfc9}input[type=search]{width:245px}label{display:block;margin:15px 0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{font-size:14px;text-align:right;padding:11px 5px;border-bottom:1px solid #24273a}th{color:#adaec9;font-weight:500}td:first-child,th:first-child{text-align:left;width:44%}td:nth-child(2){width:28%}em{display:block;height:9px;background:#8bdfcc;border-radius:3px}tr:first-child em{background:#bdaaff}a{color:#9ee7d6}footer{font-size:14px}summary{cursor:pointer}#focus{color:#c7baff}#plot{margin-bottom:16px}@media(max-width:700px){.k{grid-template-columns:1fr 1fr}td:nth-child(2),th:nth-child(2){display:none}td,th{font-size:12px}b{font-size:26px}header{font-size:12px}}
+</style>
+<main><header><span>/// FEDERICO RAMOS &nbsp; / &nbsp; DATOS ABIERTOS</span><span id="cut"></span></header>
+<h1>PEP <i>Uruguay</i></h1><p>¿Cómo se distribuyen los registros de personas políticamente expuestas entre las instituciones del país?</p>
+<section class="k" id="kpis"></section>
+<section><div class="row"><h2>Distribución institucional</h2><input id="query" type="search" placeholder="Buscar organismo…" aria-label="Buscar organismo"></div>
+<label><input type="checkbox" id="merge"> Agrupar la variante «SEGRIDAD» del MTSS</label>
+<p id="focus" aria-live="polite"></p>
+<table id="plot"><thead><tr><th>Organismo según la fuente</th><th>Escala relativa al máximo</th><th>Filas</th><th>% nacional</th><th id="delta" hidden>Variación</th></tr></thead><tbody id="list"></tbody></table>
+<nav><button id="more">Ver todas las etiquetas</button><small id="counts"></small></nav>
+</section>
+<section><h2>Calidad y alcance</h2><p id="quality"></p>
+<p>La unidad es una fila. La proporción indica el peso dentro de la lista nacional, no el porcentaje de funcionarios de cada organismo. La condición de PEP no implica una conducta ilícita.</p>
+<details><summary>Fuente y huella del CSV</summary><p><a id="source">SENACLAFT · Descargar el CSV original con datos personales</a></p><code style="overflow-wrap:anywhere" id="hash"></code></details></section>
+<section><small>LABORATORIO &nbsp; / &nbsp; DATOS SINTÉTICOS</small><h2>¿Qué cambia al subir el umbral de alerta?</h2>
+<p>300 operaciones inventadas, 20 marcadas de antemano como eventos de prueba. La regla compara el importe con una referencia ficticia. Este ejercicio no utiliza personas ni transacciones de la lista PEP.</p>
+<label>Importe mínimo frente a la referencia <select id="threshold"><option value="3">3 veces</option><option selected value="4">4 veces</option><option value="5">5 veces</option></select></label>
+<div class="k" id="lab"></div><p>El resultado depende del generador. No constituye una recomendación operativa.</p></section>
+<footer>Fuente institucional · SENACLAFT, Catálogo de Datos Abiertos de Uruguay. Procesamiento propio. <a href="https://catalogodatos.gub.uy/dataset/bcf06dc6-c41e-4307-b466-8168e7556542/resource/fdb17214-13a8-4604-acec-b11a1c612957">Ficha y licencia</a></footer></main>
+<script>
+const D=/*DATOS*/null;
+const $=id=>document.getElementById(id),num=n=>n.toLocaleString('es-UY'),pct=n=>(100*n/D.filas).toFixed(2).replace('.',',')+' %';
+const canon=s=>s.toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function metrics(id,pairs){$(id).replaceChildren();for(const [key,value] of pairs){const el=document.createElement('div'),b=document.createElement('b');b.textContent=num(value);el.append(b,key);$(id).append(el)}}
+$('cut').textContent='CORTE CSV  /  '+D.fecha;$('source').href=D.fuente;$('hash').textContent=D.sha256;
+$('quality').textContent='Identificadores repetidos: '+D.repetidos+' · Filas idénticas tras normalizar: '+D.duplicados+' · Cargos vacíos: '+D.vacios.CARGO+'. No se eliminan registros por coincidencia de identificador.';
+let all=false;
+function group(obj){const m=new Map();for(const [key,v] of Object.entries(obj)){const k=$('merge').checked?key.replace('MINISTERIO DE TRABAJO Y SEGRIDAD SOCIAL (MTSS)','MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL (MTSS)'):key;m.set(k,(m.get(k)||0)+v)}return m}
+function draw(){
+ const m=group(D.organismos),d=group(D.cambio||{}),size=m.size;
+ for(const k of d.keys())if(!m.has(k))m.set(k,0);
+ const items=[...m].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])),top=items.slice(0,3).reduce((s,r)=>s+r[1],0);
+ metrics('kpis',[['Registros',D.filas],['Identificadores distintos',D.identificadores],['Etiquetas actuales',size],['Tres primeras',pct(top)]]);
+ const rows=items.filter(([k])=>canon(k).includes(canon($('query').value.trim()))),shown=all?rows:rows.slice(0,10);
+ $('focus').textContent=num(rows.reduce((s,r)=>s+r[1],0))+' registros en la selección · '+pct(rows.reduce((s,r)=>s+r[1],0))+' del total nacional';
+ $('delta').hidden=!D.cambio;if(D.cambio)$('delta').textContent='Cambio desde '+D.desde;
+ $('list').replaceChildren();
+ for(const [k,v] of shown){let r=$('list').insertRow();r.insertCell().textContent=k;let bar=document.createElement('em');bar.style.width=100*v/items[0][1]+'%';r.insertCell().append(bar);r.insertCell().textContent=num(v);r.insertCell().textContent=pct(v);if(D.cambio)r.insertCell().textContent=d.get(k)||0}
+ $('more').hidden=rows.length<=10;$('more').textContent=all?'Mostrar las primeras 10':'Ver todas las etiquetas';$('counts').textContent=shown.length+' de '+rows.length+' etiquetas';
+}
+function simulate(){const x=D.simulacion.find(r=>r.umbral===Number($('threshold').value));metrics('lab',[['Alertas',x.aciertos+x.falsas],['Eventos detectados',x.aciertos],['Falsas alertas',x.falsas],['Eventos omitidos',x.omitidas]])}
+$('query').oninput=draw;$('merge').onchange=draw;$('more').onclick=()=>{all=!all;draw()};$('threshold').onchange=simulate;draw();simulate()
+</script></html>
