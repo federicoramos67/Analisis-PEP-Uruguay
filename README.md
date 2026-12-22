@@ -1,63 +1,32 @@
-# Análisis de Personas Políticamente Expuestas (PEP) - Uruguay
+![Análisis de PEP en Uruguay · 857 registros y 108 organismos](pep-ficha.png)
 
-![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
-![Pandas](https://img.shields.io/badge/Pandas-2.0%2B-green)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-3.7%2B-orange)
-![Seaborn](https://img.shields.io/badge/Seaborn-0.12%2B-9cf)
-![License](https://img.shields.io/badge/License-MIT-yellow)
-![Status](https://img.shields.io/badge/Status-Completo-success)
+**¿Cómo se distribuyen los cargos de las personas políticamente expuestas entre los organismos uruguayos?**
 
-**Análisis exploratorio de datos para prevención de lavado de activos según Ley N° 19.574**
+[Notebook](notebooks/1.Analisis_PEP_Uruguay.ipynb) · [Código en Python](src/analisis_pep.py) · [Gráfico de organismos](notebooks/viz_02_top_organismos.png)
 
-### Project overview (EN)
+Este caso de portafolio explora datos públicos para la prevención del lavado de activos. El análisis agrupa cargos y organismos, revisa la calidad de los datos y compara la representación del sector financiero.
 
-Exploratory analysis of Uruguay's official list of Politically Exposed Persons (PEPs), published by SENACLAFT, to categorize risk levels and generate compliance-oriented outputs (critical cases, enriched datasets, visualizations and an executive report) for AML/KYC use cases.
+| Archivo histórico | Registros |
+|---|---:|
+| Poder Judicial | 97 |
+| Poder Legislativo | 66 |
+| Fiscalía General de la Nación | 59 |
+| Otros organismos | 635 |
+| **Total** | **857** |
 
----
+## Fuente y alcance
 
-## 📋 Tabla de Contenidos
+El archivo del proyecto abarca **108 denominaciones de organismos**. Tres registros corresponden a la Administración Nacional de Correos. La [ficha del Correo Uruguayo](https://catalogodatos.gub.uy/dataset/correo-pep_correo) describe únicamente a sus jerarcas. Para consultar el listado general, véase el [recurso nacional de SENACLAFT](https://catalogodatos.gub.uy/dataset/bcf06dc6-c41e-4307-b466-8168e7556542/resource/fdb17214-13a8-4604-acec-b11a1c612957).
 
-- [Descripción del Proyecto](#-descripción-del-proyecto)
-- [Contexto y Objetivos](#-contexto-y-objetivos)
-- [Tecnologías Utilizadas](#-tecnologías-utilizadas)
-- [Visualizaciones](#-visualizaciones)
-- [Metodología](#-metodología)
-- [Hallazgos Principales](#-hallazgos-principales)
-- [Casos Críticos Identificados](#-casos-críticos-identificados)
-- [Estructura del Proyecto](#-estructura-del-proyecto)
-- [Cómo Usar Este Proyecto](#-cómo-usar-este-proyecto)
-- [Resultados y Archivos Generados](#-resultados-y-archivos-generados)
-- [Aplicaciones Prácticas](#-aplicaciones-prácticas)
-- [Próximos Pasos](#-próximos-pasos)
-- [Licencia](#-licencia)
+La versión exacta de la descarga histórica está pendiente de confirmar. Los resultados describen el archivo incluido en el proyecto y no deben usarse como lista vigente.
 
----
+**Interpretación.** La condición de PEP no implica sospecha de delito. Las categorías de este ejercicio se asignan por reglas sobre el cargo. No son calificaciones oficiales ni predicciones de conducta individual. El conjunto no contiene transacciones que permitan detectar lavado de activos.
 
-## 🎯 Descripción del Proyecto
+**Datos personales.** El CSV original incluye nombres y cédulas. El rango etario es una aproximación sin validar a partir del documento y no equivale a la edad observada.
 
-Este proyecto analiza la **lista oficial de Personas Políticamente Expuestas (PEPs)** de Uruguay publicada por **SENACLAFT** (Secretaría Nacional para la Lucha Contra el Lavado de Activos y el Financiamiento del Terrorismo).
+### Project overview
 
-El objetivo es categorizar y priorizar los 857 PEPs registrados según su nivel de riesgo, facilitando el cumplimiento normativo de instituciones financieras y otros sujetos obligados por la **Ley N° 19.574**.
-
----
-
-## 🎓 Contexto y Objetivos
-
-### Contexto Legal
-
-- **Marco normativo**: Ley N° 19.574 y decreto reglamentario N° 379/018.
-- **Fuente de datos**: Recurso "Lista actualizada de PEP" del Catálogo de Datos Abiertos del Gobierno de Uruguay.
-- **Privacidad**: Listado público oficial, sin datos sensibles adicionales.
-
-### Objetivos del Análisis
-
-1. **Categorizar** a los 857 PEPs por nivel de riesgo.
-2. **Identificar** casos críticos que requieren debida diligencia reforzada.
-3. **Clasificar** organismos por tipo.
-4. **Estimar** perfil etario.
-5. **Generar** reportes ejecutivos, archivos operativos y visualizaciones profesionales.
-
----
+Exploratory analysis of a historical Uruguayan PEP dataset. The project examines public roles and institutions for financial crime prevention research. The categories describe roles, not individual conduct.
 
 ## 🛠️ Tecnologías Utilizadas
 
@@ -87,7 +56,7 @@ Gráfico de barras verticales coloreado por tipo institucional con leyenda integ
 Gráfico de dona con tabla de datos complementaria al costado.
 
 ### 4. Sector Financiero Destacado
-Panel doble: PEPs por institución financiera + tabla de casos críticos de alto riesgo.
+Panel doble: PEPs por institución financiera + tabla de cargos en categoría alta.
 
 ### 5. Heatmap Rango Etario × Tipo de Organismo
 Mapa de calor de concentración demográfica + distribución etaria global.
@@ -103,7 +72,7 @@ El proyecto sigue un pipeline de análisis reproducible:
 1.  **Setup y Carga de Datos**: El script `src/analisis_pep.py` y el notebook cargan el dataset desde `data/`.
 2.  **Limpieza y Verificación**: Comprobaciones de duplicados y valores nulos.
 3.  **Análisis y Transformación**: Se crean columnas adicionales (`NIVEL_RIESGO`, `TIPO_ORGANISMO`, `RANGO_EDAD`) para enriquecer el dataset.
-4.  **Análisis Cruzado**: Se identifican PEPs en instituciones financieras y se detectan casos críticos.
+4.  **Análisis Cruzado**: Se identifican PEPs en instituciones financieras y se comparan las categorías de cargo.
 5.  **Visualizaciones**: 5 gráficos profesionales con estilo oscuro consistente.
 6.  **Comunicación y Exportación**: Se generan reportes y archivos derivados en `data/`.
 
@@ -141,18 +110,9 @@ El proyecto sigue un pipeline de análisis reproducible:
 
 ---
 
-## 🚨 Casos Críticos Identificados
+## Sector financiero
 
-PEPs de **alto riesgo** en el **sector financiero** (máxima prioridad para due diligence):
-
-| Nombre | Cargo | Institución |
-|--------|-------|-------------|
-| José Gerardo Amorin Batlle | Presidente | BSE |
-| Alfonsina Batalla García Da Rosa | Vicepresidente | BSE |
-| Roberto Borrelli Marchi | Secretario General | BROU |
-| Darío Gaston Burstin Lederfain | Vicepresidente | BHU |
-
----
+Las reglas del proyecto agrupan cuatro registros en la categoría alta y 48 en la media. Son resultados de la clasificación de cargos.
 
 ## 📂 Estructura del Proyecto
 
@@ -160,9 +120,9 @@ PEPs de **alto riesgo** en el **sector financiero** (máxima prioridad para due 
 Analisis-PEP-Uruguay/
 │
 ├── data/
-│   ├── 2.lista-actualizada-de-pep.csv       # Dataset oficial SENACLAFT
+│   ├── 2.lista-actualizada-de-pep.csv       # Archivo histórico de trabajo
 │   ├── pep_enriquecido.csv                  # Dataset con columnas de análisis
-│   ├── pep_alto_riesgo_finanzas.csv         # 4 casos críticos
+│   ├── pep_alto_riesgo_finanzas.csv         # 4 cargos en categoría alta
 │   └── pep_medio_riesgo_finanzas.csv        # 48 PEPs riesgo medio en finanzas
 │
 ├── notebooks/
@@ -223,7 +183,7 @@ El notebook y el script generan los siguientes archivos:
 
 **En `data/`:**
 - `pep_enriquecido.csv`: Dataset completo con `NIVEL_RIESGO`, `TIPO_ORGANISMO`, `RANGO_EDAD`.
-- `pep_alto_riesgo_finanzas.csv`: 4 PEPs de alta prioridad en sector financiero.
+- `pep_alto_riesgo_finanzas.csv`: 4 registros en la categoría alta del ejercicio.
 - `pep_medio_riesgo_finanzas.csv`: 48 PEPs de riesgo medio en sector financiero.
 
 **En `notebooks/`:**
@@ -236,15 +196,11 @@ El notebook y el script generan los siguientes archivos:
 
 ---
 
-## 💼 Aplicaciones Prácticas
+## Aplicaciones del análisis
 
-- Onboarding KYC
-- Monitoreo continuo
-- Auditorías internas
-- Reporte a SENACLAFT
-- Capacitación en AML/CFT
-
----
+- Control de calidad y normalización de listas públicas.
+- Comparación de organismos y revisión de criterios de clasificación.
+- Formación en análisis de datos para prevención de lavado de activos.
 
 ## 📈 Próximos Pasos
 
@@ -260,4 +216,4 @@ El notebook y el script generan los siguientes archivos:
 
 ## 📄 Licencia
 
-Licencia **MIT**. Datos públicos oficiales de SENACLAFT. Uso educativo y analítico.
+Licencia **MIT**. El uso de los datos se rige por las condiciones de su fuente. Uso educativo y analítico.
