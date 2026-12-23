@@ -1,56 +1,39 @@
-# PEP Uruguay 3.1 | Exposición institucional y remuneraciones
+# PEP Uruguay | Análisis de datos públicos
 
-[**Explorar el tablero**](https://federicoramos67.github.io/Analisis-PEP-Uruguay/) · [Datos agregados](exposicion.json) · [Informe ejecutivo](informe.pdf) · [English](README.en.md)
+**Exposición institucional y remuneraciones públicas** · [Federico Ramos](https://github.com/federicoramos67)
 
-Proyecto de investigación aplicada a la transparencia pública y prevención del lavado de activos.
+[**Tablero interactivo**](https://federicoramos67.github.io/Analisis-PEP-Uruguay/) · [Informe ejecutivo (PDF)](informe.pdf) · [English](README.en.md)
 
-Autor: [Federico Ramos](https://github.com/federicoramos67).
+![Resumen: 5.595 registros oficiales, 2.215 caracterizados, 39,6 % de cobertura documental](assets/resumen-ejecutivo.png)
 
-## Resultados del corte del 10/12/2026
+## Hallazgos
 
-- 5.595 registros de SENACLAFT; 5.594 identificadores distintos.
-- 1.706 registros corresponden a denominaciones de dirección y conducción institucional; 1.392 a autoridades territoriales; 584 a magistratura judicial; 405 a representación legislativa.
-- 1.043 filas (18,64 %) tienen referencia salarial por cargo; 1.172 (20,95 %) corresponden a ediles de juntas departamentales con régimen honorario documentado. En conjunto se caracterizaron 2.215 filas (39,59 %); quedan 3.380 pendientes. La cobertura se refiere a filas del listado, no a personas actualmente en funciones.
-- 895 registros requieren revisión de su familia funcional y uno carece de cargo.
+![Distribución funcional: 55,4 % de los registros en dirección institucional y autoridades territoriales](assets/distribucion-funcional.png)
 
-## Competencias institucionales
+![Escala de remuneraciones nominales en Fiscalía: 400 registros vinculados con siete referencias de cargos](assets/escala-fiscalia.png)
 
-Seis grupos de cargos cuentan con referencias normativas de atribuciones institucionales. Se diferencia la ordenación primaria y secundaria de gastos (TOCAF arts. 27 y 29) de las competencias colectivas de los órganos legislativos y de control. Los registros corresponden al listado, no a titulares vigentes.
+La investigación relaciona denominaciones de cargos con fuentes oficiales de remuneración y atribuciones institucionales. Los importes son referencias del cargo, no sueldos efectivos; el listado tampoco acredita titularidad vigente ni conductas ilícitas.
 
-## Interpretación
+## Explorar el proyecto
 
-El objetivo es estudiar el perfil funcional y económico de los cargos PEP, no calificar la conducta de sus titulares. La lista incluye funciones actuales y anteriores. No contiene ingresos efectivos, saldos, movimientos bancarios ni patrimonio. Las referencias salariales son brutas y los componentes varían entre instituciones. Los intervalos judiciales cubren ejemplos de escalas con convenio (enero) y sin convenio (julio), no representan rangos personales ni una escala uniforme a una única fecha.
+| Entregable | Contenido |
+|---|---|
+| [Tablero interactivo](https://federicoramos67.github.io/Analisis-PEP-Uruguay/) | Exploración y filtros por cargo e institución |
+| [Informe ejecutivo](informe.pdf) | Resumen de resultados en PDF |
+| [Metodología y fuentes](docs/metodologia.md) | Criterios de cruce, alcance y referencias oficiales |
+| [Datos agregados](exposicion.json) | Resultados estructurados, fuentes y huella del CSV |
+| [Código](exposicion.py) · [Pruebas](test_exposicion.py) | Pipeline reproducible en Python y 10 pruebas automatizadas |
+| [Generador de gráficos](generar_visuales.py) | Visualizaciones reproducibles desde los agregados |
 
-La Ley 19.574, artículos [19](https://www.impo.com.uy/bases/leyes/19574-2017/19) y [20](https://www.impo.com.uy/bases/leyes/19574-2017/20), da el marco conceptual de debida diligencia. No se asigna un puntaje de riesgo individual ni se monitorean cuentas. No se publican nombres ni cédulas en las salidas de esta versión. Los datos crudos de revisiones antiguas permanecen en la historia previa de Git y deben revisarse aparte.
+**Datos:** [SENACLAFT · Catálogo oficial de datos abiertos](https://catalogodatos.gub.uy/dataset/senaclaft-personas_expuestas_politicamente) · corte 10/12/2026. Código bajo [licencia MIT](LICENSE).
 
-## Fuentes
+### Reproducir
 
-- [Listado PEP oficial](https://catalogodatos.gub.uy/dataset/senaclaft-personas_expuestas_politicamente).
-- [Presidencia: remuneraciones 2026](https://www.gub.uy/presidencia/institucional/remuneraciones/remuneraciones-2026).
-- [MTSS: remuneraciones mensuales](https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/recursos-humanos/remuneraciones-mensuales-del-inciso).
-- [Poder Judicial: estructura de remuneraciones](https://www.poderjudicial.gub.uy/transparencia/estructura-de-remuneraciones).
+Python 3.12. Descargar el CSV oficial y mantenerlo fuera del repositorio.
 
-Cada referencia incluye un vínculo documental, periodo, denominación normalizada, alias aceptados y base remunerativa en exposicion.json. El sueldo no se estima para cargos genéricos cuyo organismo o escalafón no permiten distinguir una referencia.
+```sh
+python exposicion.py RUTA_CSV --salida resultados/v31
+python -m unittest test_exposicion -v
+```
 
-- [Fiscalía: escala nominal](https://www.gub.uy/fiscalia-general-nacion/institucional/recursos-humanos/remuneraciones/escala-retribuciones-nominales).
-- [Interior: remuneraciones](https://www.gub.uy/ministerio-interior/institucional/recursos-humanos/remuneraciones).
-- CGN: instructivo aumento salarial 2026, referencia general para ministerios; vínculo directo en el JSON.
-- [Constitución, art. 295](https://www.impo.com.uy/bases/constitucion/1967-1967/295): régimen honorario de las juntas.
-- [TOCAF, art. 27](https://www.impo.com.uy/bases/tocaf2012/150-2012/27) y [art. 29](https://www.impo.com.uy/bases/tocaf2012/150-2012/29).
-
-## Reproducción
-
-Descargar el CSV original desde SENACLAFT; no versionarlo en el repositorio. Python 3.12, biblioteca estándar.
-
-    python exposicion.py RUTA_CSV --salida resultados/v31
-    python -m unittest test_exposicion -v
-
-La huella del CSV debe coincidir con la publicada para reproducir el corte exacto. Las salidas contienen solo agregados y referencias salariales de cargos. El cruce usa alias revisados de forma explícita. Las familias funcionales son reglas textuales, no un organigrama jurídico ni niveles de riesgo.
-
-## Próximos pasos
-
-Ampliar los cruces a Parlamento, intendencias, empresas públicas; comprobar vigencia de cada escala y titularidad mediante fuentes oficiales; documentar competencias de decisión y administración de recursos con organigramas y normativa. No completar montos ausentes mediante estimaciones.
-
-## Licencia
-
-La licencia MIT cubre el código; las fuentes gubernamentales conservan sus términos correspondientes.
+Los gráficos publicados se regeneran con Pillow desde `exposicion.json`; detalles en la [documentación](docs/metodologia.md).
