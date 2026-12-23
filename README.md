@@ -2,7 +2,9 @@
 
 [**Explorar el tablero**](https://federicoramos67.github.io/Analisis-PEP-Uruguay/) · [Datos agregados](exposicion.json) · [Informe ejecutivo](informe.pdf) · [English](README.en.md)
 
-Proyecto de investigación aplicada a la transparencia pública y prevención del lavado de activos. Desarrollado con Fede Factory.
+Proyecto de investigación aplicada a la transparencia pública y prevención del lavado de activos.
+
+Autor: [Federico Ramos](https://github.com/federicoramos67).
 
 ## Resultados del corte del 10/12/2026
 
@@ -49,6 +51,6 @@ La huella del CSV debe coincidir con la publicada para reproducir el corte exact
 
 Ampliar los cruces a Parlamento, intendencias, empresas públicas; comprobar vigencia de cada escala y titularidad mediante fuentes oficiales; documentar competencias de decisión y administración de recursos con organigramas y normativa. No completar montos ausentes mediante estimaciones.
 
-## Archivo de la versión 2.1
+## Licencia
 
-La [versión histórica 2.1](https://github.com/federicoramos67/Analisis-PEP-Uruguay/tree/4bd4494c1725146140eeb63a87e51ece7bb83436) conserva el laboratorio experimental que ya no forma parte del tablero principal. La licencia MIT cubre el código; las fuentes gubernamentales conservan sus términos correspondientes.
+La licencia MIT cubre el código; las fuentes gubernamentales conservan sus términos correspondientes.
