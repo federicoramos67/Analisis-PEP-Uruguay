@@ -2,13 +2,13 @@
 
 **¿Cómo se distribuyen los registros de personas políticamente expuestas entre las instituciones uruguayas?**
 
-[English](README.en.md) · [Descargar tablero HTML](https://raw.githubusercontent.com/federicoramos67/Analisis-PEP-Uruguay/main/index.html) · [Datos agregados](muestra.json) · [Método en Python](analizar.py)
+[English](README.en.md) · [Tablero HTML (descarga)](https://raw.githubusercontent.com/federicoramos67/Analisis-PEP-Uruguay/main/index.html) · [Datos agregados](muestra.json) · [Método en Python](analizar.py)
 
 ![Resumen de la distribución institucional](resumen.png)
 
 ## Entregables del laboratorio avanzado
 
-- [Análisis institucional y simulación](analisis.html) · [Informe ejecutivo](informe.pdf) · [Demo audiovisual](demo.mp4).
+- [Análisis institucional y simulación (web)](https://federicoramos67.github.io/Analisis-PEP-Uruguay/analisis.html) · [Informe ejecutivo](informe.pdf) · [Demo audiovisual](demo.mp4).
 - [Archivo histórico agregado](historico.json) y [resultados completos](analisis.json).
 - DuckDB: tabla de conteos agregados, siete familias por reglas textuales; 938 filas quedan sin clasificar. No es una taxonomía jurídica.
 - Archivo histórico: 857 filas, commit del 31/12/2025, no fecha oficial de corte. La diferencia de 4.738 filas no acredita un cambio temporal real.
