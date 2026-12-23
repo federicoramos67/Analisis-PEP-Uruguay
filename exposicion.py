@@ -52,6 +52,55 @@ REFERENCES=[
  (J,'Juez de conciliación',('JUEZ DE CONCILIACION',),'246943','judicial'),
  (J,'Juez de faltas',('JUEZ DE FALTAS',),'246943','judicial'),
 ]
+# Official institutional sources: references are for positions, not individuals.
+FGN='FISCALIA GENERAL DE LA NACION'
+MI='MINISTERIO DEL INTERIOR (MI)'
+MINISTERIOS=(
+ M,MI,'MINISTERIO DE AMBIENTE','MINISTERIO DE DEFENSA NACIONAL (MDN)',
+ 'MINISTERIO DE DESARROLLO SOCIAL (MIDES)','MINISTERIO DE ECONOMIA Y FINANZAS (MEF)',
+ 'MINISTERIO DE EDUCACION Y CULTURA (MEC)','MINISTERIO DE GANADERIA, AGRICULTURA Y PESCA (MGAP)',
+ 'MINISTERIO DE INDUSTRIA, ENERGIA Y MINERIA (MIEM)','MINISTERIO DE RELACIONES EXTERIORES (MRREE)',
+ 'MINISTERIO DE SALUD PUBLICA (MSP)','MINISTERIO DE TRANSPORTE Y OBRAS PUBLICAS (MTOP)',
+ 'MINISTERIO DE TURISMO','MINISTERIO DE VIVIENDA Y ORDENAMIENTO TERRITORIAL (MVOT)')
+DEPARTAMENTOS=('ARTIGAS','CANELONES','CERRO LARGO','COLONIA','DURAZNO','FLORES','FLORIDA','LAVALLEJA','MALDONADO','MONTEVIDEO','PAYSANDU','RIO NEGRO','RIVERA','ROCHA','SALTO','SAN JOSE','SORIANO','TACUAREMBO','TREINTA Y TRES')
+JUNTAS={'JUNTA DEPARTAMENTAL DE '+x for x in DEPARTAMENTOS}
+INTENDENCIAS={'INTENDENCIA DE '+x for x in DEPARTAMENTOS}
+SOURCES.update({
+ 'cgn':{'url':'https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/documentos/publicaciones/Instructivo%20N%201%20-%20Aumento%20salarial%202026.pdf#page=9','fecha':'2026-01','base':'Referencia general CGN: ministro 399347 UYU; subsecretario 85 % (redondeado a peso entero)'},
+ 'mi':{'url':'https://www.gub.uy/ministerio-interior/institucional/recursos-humanos/remuneraciones','fecha':'2026','base':'Escala nominal mensual del Ministerio del Interior'},
+ 'fgn':{'url':'https://www.gub.uy/fiscalia-general-nacion/institucional/recursos-humanos/remuneraciones/escala-retribuciones-nominales','fecha':'2026-01-01','base':'Retribución nominal mensual publicada'},
+})
+MIN_ALIASES=('MINISTRO','MINISTRA')
+SUB_ALIASES=('SUBSECRETARIO','SUBSECRETARIA','SUB SECRETARIO')
+REFERENCES=[x for x in REFERENCES if x[0]!=M]
+for org in MINISTERIOS:
+    src='mtss' if org==M else 'mi' if org==MI else 'cgn'
+    REFERENCES.extend([(org,'Ministro de Estado',MIN_ALIASES,'399346' if org==MI else '399347',src),
+        (org,'Subsecretario de Estado',SUB_ALIASES,'339444' if org==MI else '339445',src)])
+REFERENCES.extend([
+ (MI,'Dirección General de Secretaría',('DIRECTOR GENERAL DE SECRETARIA','DIRECTORA GENERAL DE SECRETARIA'),'279542','mi'),
+ (FGN,'Fiscal letrado adscripto',('FISCAL LETRADA ADSCRIPTA','FISCAL LETRADO ADSCRIPTO'),'197367','fgn'),
+ (FGN,'Fiscal letrado adjunto',('FISCAL LETRADA ADJUNTA','FISCAL LETRADO ADJUNTO'),'235853','fgn'),
+ (FGN,'Fiscal letrado departamental',('FISCAL LETRADA DEPARTAMENTAL','FISCAL LETRADO DEPARTAMENTAL'),'275101','fgn'),
+ (FGN,'Fiscal letrado de Montevideo',('FISCAL LETRADA DE MONTEVIDEO','FISCAL LETRADO DE MONTEVIDEO'),'353593','fgn'),
+ (FGN,'Fiscal letrado suplente',('FISCAL LETRADA SUPLENTE','FISCAL LETRADO SUPLENTE'),'314347','fgn'),
+ (FGN,'Prosecretaría letrada',('PROSECRETARIA LETRADA','PROSECRETARIO LETRADO'),'275101','fgn'),
+ (FGN,'Secretaría general',('SECRETARIA GENERAL','SECRETARIO GENERAL'),'304585','fgn'),
+])
+HONORARIO='https://www.impo.com.uy/bases/constitucion/1967-1967/295'
+TOCAF='https://www.impo.com.uy/bases/tocaf2012/150-2012/'
+CONST='https://www.impo.com.uy/bases/constitucion/1967-1967/'
+# Descriptive legal roles. No discretionary power or risk inferred from a job title.
+def legal_groups(counts):
+    rules=[
+      ('Presidencia',lambda o,c:o==P and c=='PRESIDENTE DE LA REPUBLICA','Ordenación primaria en Presidencia; en el Ejecutivo, en acuerdo ministerial.',TOCAF+'27'),
+      ('Ministerios',lambda o,c:o in MINISTERIOS and c in MIN_ALIASES,'Ordenación secundaria en su ministerio, dentro de límites legales.',TOCAF+'29'),
+      ('Suprema Corte de Justicia',lambda o,c:o==J and c=='MINISTRO SUPREMA CORTE DE JUSTICIA','Ordenación primaria del órgano colegiado, no de cada miembro por separado.',TOCAF+'27'),
+      ('Intendencias',lambda o,c:o in INTENDENCIAS and c in ('INTENDENTE','INTENDENTA'),'Ordenación primaria dentro de su competencia departamental.',TOCAF+'27'),
+      ('Juntas departamentales',lambda o,c:o in JUNTAS and c in ('EDIL','EDILA'),'Competencias normativas y de control de la Junta como órgano; no acredita facultad individual de gasto.',CONST+'273'),
+      ('Parlamento',lambda o,c:o==L and c in ('SENADOR','SENADORA','REPRESENTANTE NACIONAL','DIPUTADO','DIPUTADA'),'Competencias legislativas y de control de la Asamblea, de ejercicio colectivo.',CONST+'85'),
+    ]
+    return [{'grupo':label,'filas_pep':sum(n for (o,c),n in counts.items() if test(o,c)),'competencia':desc,'fuente':url} for label,test,desc,url in rules]
 # Ranges cover only the published examples from two regimes at different dates.
 # They are not salary bounds for a specific PEP or a single contemporaneous scale.
 JUDICIAL_MIN={'Ministro de la Suprema Corte de Justicia':'433335','Ministro de Tribunal de Apelaciones':'336458',
@@ -88,9 +137,11 @@ def run(raw):
         if n:
             matches.append({'organismo':org,'cargo':label,'filas_pep':n,'referencia_uyu':amount,'fuente':src,'alias':list(aliases),'tipo':'referencia_condicional' if src=='judicial' else 'referencia_del_cargo', 'referencia_min_uyu':JUDICIAL_MIN.get(label,amount), 'fuente_alternativa':'judicial_alt' if src=='judicial' else None})
     matched=sum(x['filas_pep'] for x in matches)
+    honorary=sum(n for (o,c),n in counts.items() if o in JUNTAS and c in ('EDIL','EDILA'))
+    assert honorary+matched<=data['filas']
     assert sum(groups.values())==data['filas']
     digest=hashlib.sha256(raw).hexdigest()
-    return {'version':'3.0','fuente_pep':URL,'sha256':digest,'fecha_recurso':'2026-12-10' if digest=='7c7b48fa2a4afa6873ab6bd84fa59fa913c59ce94807775d100b22dcba0ad2f4' else None,'filas':data['filas'],'identificadores':data['identificadores'],'familias':groups.most_common(),'referencias':sorted(matches,key=lambda x:Decimal(x['referencia_uyu']),reverse=True),'filas_con_referencia':matched,'sin_referencia':data['filas']-matched,'fuentes':SOURCES}
+    return {'version':'3.1','fuente_pep':URL,'sha256':digest,'fecha_recurso':'2026-12-10' if digest=='7c7b48fa2a4afa6873ab6bd84fa59fa913c59ce94807775d100b22dcba0ad2f4' else None,'filas':data['filas'],'identificadores':data['identificadores'],'familias':groups.most_common(),'referencias':sorted(matches,key=lambda x:Decimal(x['referencia_uyu']),reverse=True),'filas_con_referencia':matched,'sin_referencia':data['filas']-matched,'honorarios':{'filas_pep':honorary,'fuente':HONORARIO,'regimen':'Cargo honorario; no implica ausencia de otros ingresos, compensaciones o reintegros.'},'pendientes':data['filas']-matched-honorary,'competencias':legal_groups(counts),'fuentes':SOURCES}
 
 def render(data, dest):
     template=(ROOT/'panel-v3.html').read_text(encoding='utf8')
@@ -101,4 +152,4 @@ def render(data, dest):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('csv',type=Path);p.add_argument('--salida',type=Path,required=True);a=p.parse_args()
     result=run(a.csv.read_bytes());a.salida.mkdir(parents=True,exist_ok=False);render(result,a.salida)
-    print(json.dumps({k:result[k] for k in ['filas','filas_con_referencia','sin_referencia','familias']},ensure_ascii=False,indent=2))
+    print(json.dumps({k:result[k] for k in ['filas','filas_con_referencia','sin_referencia','pendientes','honorarios','competencias','familias']},ensure_ascii=False,indent=2))

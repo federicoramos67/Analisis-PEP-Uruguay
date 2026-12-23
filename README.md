@@ -1,4 +1,4 @@
-# PEP Uruguay 3.0 | Exposición institucional y remuneraciones
+# PEP Uruguay 3.1 | Exposición institucional y remuneraciones
 
 [**Explorar el tablero**](https://federicoramos67.github.io/Analisis-PEP-Uruguay/) · [Datos agregados](exposicion.json) · [Informe ejecutivo](informe.pdf) · [English](README.en.md)
 
@@ -8,8 +8,12 @@ Proyecto de investigación aplicada a la transparencia pública y prevención de
 
 - 5.595 registros de SENACLAFT; 5.594 identificadores distintos.
 - 1.706 registros corresponden a denominaciones de dirección y conducción institucional; 1.392 a autoridades territoriales; 584 a magistratura judicial; 405 a representación legislativa.
-- 596 filas (10,65 %) tienen una referencia salarial por denominación de cargo en Presidencia, MTSS o Poder Judicial. 4.999 aún no tienen cruce salarial. La cobertura se refiere a filas del listado, no a personas actualmente en funciones.
+- 1.043 filas (18,64 %) tienen referencia salarial por cargo; 1.172 (20,95 %) corresponden a ediles de juntas departamentales con régimen honorario documentado. En conjunto se caracterizaron 2.215 filas (39,59 %); quedan 3.380 pendientes. La cobertura se refiere a filas del listado, no a personas actualmente en funciones.
 - 895 registros requieren revisión de su familia funcional y uno carece de cargo.
+
+## Competencias institucionales
+
+Seis grupos de cargos cuentan con referencias normativas de atribuciones institucionales. Se diferencia la ordenación primaria y secundaria de gastos (TOCAF arts. 27 y 29) de las competencias colectivas de los órganos legislativos y de control. Los registros corresponden al listado, no a titulares vigentes.
 
 ## Interpretación
 
@@ -26,18 +30,24 @@ La Ley 19.574, artículos [19](https://www.impo.com.uy/bases/leyes/19574-2017/19
 
 Cada referencia incluye un vínculo documental, periodo, denominación normalizada, alias aceptados y base remunerativa en exposicion.json. El sueldo no se estima para cargos genéricos cuyo organismo o escalafón no permiten distinguir una referencia.
 
+- [Fiscalía: escala nominal](https://www.gub.uy/fiscalia-general-nacion/institucional/recursos-humanos/remuneraciones/escala-retribuciones-nominales).
+- [Interior: remuneraciones](https://www.gub.uy/ministerio-interior/institucional/recursos-humanos/remuneraciones).
+- CGN: instructivo aumento salarial 2026, referencia general para ministerios; vínculo directo en el JSON.
+- [Constitución, art. 295](https://www.impo.com.uy/bases/constitucion/1967-1967/295): régimen honorario de las juntas.
+- [TOCAF, art. 27](https://www.impo.com.uy/bases/tocaf2012/150-2012/27) y [art. 29](https://www.impo.com.uy/bases/tocaf2012/150-2012/29).
+
 ## Reproducción
 
 Descargar el CSV original desde SENACLAFT; no versionarlo en el repositorio. Python 3.12, biblioteca estándar.
 
-    python exposicion.py RUTA_CSV --salida resultados/v3
+    python exposicion.py RUTA_CSV --salida resultados/v31
     python -m unittest test_exposicion -v
 
 La huella del CSV debe coincidir con la publicada para reproducir el corte exacto. Las salidas contienen solo agregados y referencias salariales de cargos. El cruce usa alias revisados de forma explícita. Las familias funcionales son reglas textuales, no un organigrama jurídico ni niveles de riesgo.
 
 ## Próximos pasos
 
-Ampliar los cruces a Parlamento, intendencias, empresas públicas y fiscalía; comprobar vigencia de cada escala y titularidad mediante fuentes oficiales; documentar competencias de decisión y administración de recursos con organigramas y normativa. No completar montos ausentes mediante estimaciones.
+Ampliar los cruces a Parlamento, intendencias, empresas públicas; comprobar vigencia de cada escala y titularidad mediante fuentes oficiales; documentar competencias de decisión y administración de recursos con organigramas y normativa. No completar montos ausentes mediante estimaciones.
 
 ## Archivo de la versión 2.1
 

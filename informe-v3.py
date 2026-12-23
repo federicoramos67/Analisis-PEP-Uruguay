@@ -19,16 +19,16 @@ t(44,H-99,'PEP Uruguay',44,fg,True)
 t(44,H-124,'Exposición institucional y remuneraciones públicas',15,muted)
 t(44,H-166,num(d['filas']),44,accent,True)
 t(44,H-187,'registros analizados',11)
-t(260,H-166,num(d['filas_con_referencia']),44,accent,True)
-t(260,H-187,'filas con referencia salarial ('+f"{100*d['filas_con_referencia']/d['filas']:.2f}".replace('.',',')+' %)',11)
+t(260,H-166,num(d['filas_con_referencia']+d['honorarios']['filas_pep']),44,accent,True)
+t(260,H-187,'con régimen o referencia documentados',11)
 t(44,H-229,'Familias funcionales',17,fg,True)
 y=H-254
 for name,n in d['familias']:
     t(44,y,name,10);t(500,y,num(n),10,accent,True)
     c.setFillColor(blue);c.rect(44,y-10,440*n/d['familias'][0][1],5,fill=1,stroke=0);y-=26
 y-=12;t(44,y,'Cobertura y límites',17,fg,True);y-=23
-y=para(y,f"{num(d['sin_referencia'])} filas sin cruce salarial. Se vinculan denominaciones de cargos con escalas públicas de Presidencia, MTSS y Poder Judicial; no se atribuyen ingresos reales a personas.")
-y-=6;y=para(y,'Las escalas judiciales corresponden a distintos regímenes y fechas. La lista PEP incluye cargos anteriores; su condición no indica actividad ilícita. No se analizan movimientos bancarios.')
+y=para(y,f"{num(d['filas_con_referencia'])} filas con referencia salarial, {num(d['honorarios']['filas_pep'])} honorarias (art. 295) y {num(d['pendientes'])} pendientes. No se atribuyen ingresos reales a personas.")
+y-=6;y=para(y,'Las atribuciones de gasto se documentan en TOCAF (arts. 27 y 29); las competencias colectivas no se trasladan a cada integrante. Las escalas judiciales corresponden a distintos regímenes y fechas. La condición PEP no implica delito.')
 y-=5;t(44,y,'Fuentes y reproducción',13,fg,True);y-=19
 para(y,'SENACLAFT: fecha del CSV '+(d['fecha_recurso'] or 'sin confirmar')+'. Documentos de remuneración de 2026. Referencias, alias y huella del CSV en el tablero y el repositorio.')
 t(44,30,'federicoramos67.github.io/Analisis-PEP-Uruguay/',10,accent)

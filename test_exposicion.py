@@ -29,5 +29,18 @@ class TestExposicion(unittest.TestCase):
     def test_snapshot(self):
         d=json.loads((Path(__file__).parent/'exposicion.json').read_text(encoding='utf8'))
         self.assertEqual(sum(n for _,n in d['familias']),5595)
-        self.assertEqual(sum(x['filas_pep'] for x in d['referencias']),596)
-        self.assertEqual(d['sin_referencia'],4999)
+        self.assertEqual(sum(x['filas_pep'] for x in d['referencias']),1043)
+        self.assertEqual(d['sin_referencia'],4552)
+    def test_honorario_y_competencias(self):
+        d=run(make([['1','A','EDIL','JUNTA DEPARTAMENTAL DE ARTIGAS'],['2','B','EDIL','OTRO'],['3','C','INTENDENTE','BANCO CENTRAL DEL URUGUAY (BCU)'],['4','D','INTENDENTE','INTENDENCIA DE ARTIGAS']]))
+        self.assertEqual(d['honorarios']['filas_pep'],1)
+        self.assertEqual(d['pendientes'],3)
+        self.assertEqual(next(x for x in d['competencias'] if x['grupo']=='Intendencias')['filas_pep'],1)
+    def test_fiscalia_sin_inferencia(self):
+        d=run(make([['1','A','FISCAL LETRADA ADSCRIPTA','FISCALIA GENERAL DE LA NACION'],['2','B','FISCAL LETRADO','FISCALIA GENERAL DE LA NACION']]))
+        self.assertEqual(d['filas_con_referencia'],1)
+        self.assertEqual(d['referencias'][0]['referencia_uyu'],'197367')
+    def test_balance(self):
+        d=json.loads((Path(__file__).parent/'exposicion.json').read_text(encoding='utf8'))
+        self.assertEqual(d['filas_con_referencia']+d['honorarios']['filas_pep']+d['pendientes'],d['filas'])
+        self.assertEqual(d['honorarios']['filas_pep'],1172)

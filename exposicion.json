@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "3.1",
   "fuente_pep": "https://catalogodatos.gub.uy/dataset/bcf06dc6-c41e-4307-b466-8168e7556542/resource/fdb17214-13a8-4604-acec-b11a1c612957/download/lista-actualizada-de-pep.csv",
   "sha256": "7c7b48fa2a4afa6873ab6bd84fa59fa913c59ce94807775d100b22dcba0ad2f4",
   "fecha_recurso": "2026-12-10",
@@ -77,10 +77,193 @@
       "referencia_uyu": "399347",
       "fuente": "mtss",
       "alias": [
-        "MINISTRO"
+        "MINISTRO",
+        "MINISTRA"
       ],
       "tipo": "referencia_del_cargo",
       "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE AMBIENTE",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 1,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE DEFENSA NACIONAL (MDN)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE DESARROLLO SOCIAL (MIDES)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE ECONOMIA Y FINANZAS (MEF)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE EDUCACION Y CULTURA (MEC)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE GANADERIA, AGRICULTURA Y PESCA (MGAP)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 1,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE INDUSTRIA, ENERGIA Y MINERIA (MIEM)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE RELACIONES EXTERIORES (MRREE)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 3,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE SALUD PUBLICA (MSP)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 3,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE TRANSPORTE Y OBRAS PUBLICAS (MTOP)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 1,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE TURISMO",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE VIVIENDA Y ORDENAMIENTO TERRITORIAL (MVOT)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "399347",
+      "fuente": "cgn",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DEL INTERIOR (MI)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 1,
+      "referencia_uyu": "399346",
+      "fuente": "mi",
+      "alias": [
+        "MINISTRO",
+        "MINISTRA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399346",
       "fuente_alternativa": null
     },
     {
@@ -99,16 +282,212 @@
       "fuente_alternativa": "judicial_alt"
     },
     {
+      "organismo": "FISCALIA GENERAL DE LA NACION",
+      "cargo": "Fiscal letrado de Montevideo",
+      "filas_pep": 39,
+      "referencia_uyu": "353593",
+      "fuente": "fgn",
+      "alias": [
+        "FISCAL LETRADA DE MONTEVIDEO",
+        "FISCAL LETRADO DE MONTEVIDEO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "353593",
+      "fuente_alternativa": null
+    },
+    {
       "organismo": "MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL (MTSS)",
       "cargo": "Subsecretario de Estado",
       "filas_pep": 1,
       "referencia_uyu": "339445",
       "fuente": "mtss",
       "alias": [
-        "SUBSECRETARIO"
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
       ],
       "tipo": "referencia_del_cargo",
       "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE AMBIENTE",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE DEFENSA NACIONAL (MDN)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 3,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE DESARROLLO SOCIAL (MIDES)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE ECONOMIA Y FINANZAS (MEF)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE EDUCACION Y CULTURA (MEC)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE GANADERIA, AGRICULTURA Y PESCA (MGAP)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 1,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE INDUSTRIA, ENERGIA Y MINERIA (MIEM)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE SALUD PUBLICA (MSP)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 1,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE TRANSPORTE Y OBRAS PUBLICAS (MTOP)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 1,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE TURISMO",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DE VIVIENDA Y ORDENAMIENTO TERRITORIAL (MVOT)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "339445",
+      "fuente": "cgn",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DEL INTERIOR (MI)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "339444",
+      "fuente": "mi",
+      "alias": [
+        "SUBSECRETARIO",
+        "SUBSECRETARIA",
+        "SUB SECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339444",
       "fuente_alternativa": null
     },
     {
@@ -123,6 +502,76 @@
       "tipo": "referencia_condicional",
       "referencia_min_uyu": "261764",
       "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "FISCALIA GENERAL DE LA NACION",
+      "cargo": "Fiscal letrado suplente",
+      "filas_pep": 1,
+      "referencia_uyu": "314347",
+      "fuente": "fgn",
+      "alias": [
+        "FISCAL LETRADA SUPLENTE",
+        "FISCAL LETRADO SUPLENTE"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "314347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "FISCALIA GENERAL DE LA NACION",
+      "cargo": "Secretaría general",
+      "filas_pep": 2,
+      "referencia_uyu": "304585",
+      "fuente": "fgn",
+      "alias": [
+        "SECRETARIA GENERAL",
+        "SECRETARIO GENERAL"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "304585",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "MINISTERIO DEL INTERIOR (MI)",
+      "cargo": "Dirección General de Secretaría",
+      "filas_pep": 1,
+      "referencia_uyu": "279542",
+      "fuente": "mi",
+      "alias": [
+        "DIRECTOR GENERAL DE SECRETARIA",
+        "DIRECTORA GENERAL DE SECRETARIA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "279542",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "FISCALIA GENERAL DE LA NACION",
+      "cargo": "Fiscal letrado departamental",
+      "filas_pep": 65,
+      "referencia_uyu": "275101",
+      "fuente": "fgn",
+      "alias": [
+        "FISCAL LETRADA DEPARTAMENTAL",
+        "FISCAL LETRADO DEPARTAMENTAL"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "275101",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "FISCALIA GENERAL DE LA NACION",
+      "cargo": "Prosecretaría letrada",
+      "filas_pep": 2,
+      "referencia_uyu": "275101",
+      "fuente": "fgn",
+      "alias": [
+        "PROSECRETARIA LETRADA",
+        "PROSECRETARIO LETRADO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "275101",
+      "fuente_alternativa": null
     },
     {
       "organismo": "PRESIDENCIA DE LA REPUBLICA",
@@ -230,6 +679,20 @@
       "fuente_alternativa": null
     },
     {
+      "organismo": "FISCALIA GENERAL DE LA NACION",
+      "cargo": "Fiscal letrado adjunto",
+      "filas_pep": 29,
+      "referencia_uyu": "235853",
+      "fuente": "fgn",
+      "alias": [
+        "FISCAL LETRADA ADJUNTA",
+        "FISCAL LETRADO ADJUNTO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "235853",
+      "fuente_alternativa": null
+    },
+    {
       "organismo": "PRESIDENCIA DE LA REPUBLICA",
       "cargo": "Subdirección de la Agencia Reguladora de Compras Estatales",
       "filas_pep": 1,
@@ -241,10 +704,68 @@
       "tipo": "referencia_del_cargo",
       "referencia_min_uyu": "219640.79",
       "fuente_alternativa": null
+    },
+    {
+      "organismo": "FISCALIA GENERAL DE LA NACION",
+      "cargo": "Fiscal letrado adscripto",
+      "filas_pep": 262,
+      "referencia_uyu": "197367",
+      "fuente": "fgn",
+      "alias": [
+        "FISCAL LETRADA ADSCRIPTA",
+        "FISCAL LETRADO ADSCRIPTO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "197367",
+      "fuente_alternativa": null
     }
   ],
-  "filas_con_referencia": 596,
-  "sin_referencia": 4999,
+  "filas_con_referencia": 1043,
+  "sin_referencia": 4552,
+  "honorarios": {
+    "filas_pep": 1172,
+    "fuente": "https://www.impo.com.uy/bases/constitucion/1967-1967/295",
+    "regimen": "Cargo honorario; no implica ausencia de otros ingresos, compensaciones o reintegros."
+  },
+  "pendientes": 3380,
+  "competencias": [
+    {
+      "grupo": "Presidencia",
+      "filas_pep": 2,
+      "competencia": "Ordenación primaria en Presidencia; en el Ejecutivo, en acuerdo ministerial.",
+      "fuente": "https://www.impo.com.uy/bases/tocaf2012/150-2012/27"
+    },
+    {
+      "grupo": "Ministerios",
+      "filas_pep": 26,
+      "competencia": "Ordenación secundaria en su ministerio, dentro de límites legales.",
+      "fuente": "https://www.impo.com.uy/bases/tocaf2012/150-2012/29"
+    },
+    {
+      "grupo": "Suprema Corte de Justicia",
+      "filas_pep": 7,
+      "competencia": "Ordenación primaria del órgano colegiado, no de cada miembro por separado.",
+      "fuente": "https://www.impo.com.uy/bases/tocaf2012/150-2012/27"
+    },
+    {
+      "grupo": "Intendencias",
+      "filas_pep": 17,
+      "competencia": "Ordenación primaria dentro de su competencia departamental.",
+      "fuente": "https://www.impo.com.uy/bases/tocaf2012/150-2012/27"
+    },
+    {
+      "grupo": "Juntas departamentales",
+      "filas_pep": 1172,
+      "competencia": "Competencias normativas y de control de la Junta como órgano; no acredita facultad individual de gasto.",
+      "fuente": "https://www.impo.com.uy/bases/constitucion/1967-1967/273"
+    },
+    {
+      "grupo": "Parlamento",
+      "filas_pep": 405,
+      "competencia": "Competencias legislativas y de control de la Asamblea, de ejercicio colectivo.",
+      "fuente": "https://www.impo.com.uy/bases/constitucion/1967-1967/85"
+    }
+  ],
   "fuentes": {
     "presidente": {
       "url": "https://www.gub.uy/presidencia/sites/presidencia/files/2026-10/04%20Retribuci%C3%B3n%20Presidente%20de%20la%20Rep%C3%BAblica%202026.pdf",
@@ -270,6 +791,21 @@
       "url": "https://www.poderjudicial.gub.uy/sites/default/files/2026-06/Escalaf%C3%B3n%20I%20y%20Q%20Magistrados%20y%20Particular%20Confianza%20-%20Con%20Convenio.pdf",
       "fecha": "2026-01-01",
       "base": "Nominal con compensaciones, escenario con convenio; no asignado a titulares"
+    },
+    "cgn": {
+      "url": "https://www.gub.uy/ministerio-economia-finanzas/sites/ministerio-economia-finanzas/files/documentos/publicaciones/Instructivo%20N%201%20-%20Aumento%20salarial%202026.pdf#page=9",
+      "fecha": "2026-01",
+      "base": "Referencia general CGN: ministro 399347 UYU; subsecretario 85 % (redondeado a peso entero)"
+    },
+    "mi": {
+      "url": "https://www.gub.uy/ministerio-interior/institucional/recursos-humanos/remuneraciones",
+      "fecha": "2026",
+      "base": "Escala nominal mensual del Ministerio del Interior"
+    },
+    "fgn": {
+      "url": "https://www.gub.uy/fiscalia-general-nacion/institucional/recursos-humanos/remuneraciones/escala-retribuciones-nominales",
+      "fecha": "2026-01-01",
+      "base": "Retribución nominal mensual publicada"
     }
   }
 }
