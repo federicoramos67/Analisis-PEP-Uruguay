@@ -1,207 +1,297 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PEP Uruguay · Distribución institucional</title>
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PEP Uruguay | Exposición institucional</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#0a0c15;color:#f5f4fc;font:16px/1.5 "Segoe UI",sans-serif}main{max-width:1170px;margin:auto;padding:36px 5%}header,.row,nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap;justify-content:space-between}header,small,label,button{font:14px Consolas,monospace;color:#9ee7d6}header{letter-spacing:1px}h1{font-size:clamp(36px,6vw,67px);letter-spacing:-2px;margin:30px 0 0;line-height:1.1}i{font-family:Georgia;color:#bdaaff;font-weight:normal}p,footer{color:#bec4d9;max-width:850px}section{border-top:1px solid #33364b;margin:28px 0;padding-top:16px}.k{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}b{display:block;font-size:34px;color:#fff}h2{font-size:24px;margin:8px 0}input,button,select{border:1px solid #494963;border-radius:6px;padding:10px;background:#15182a;color:white;max-width:100%}button,select{cursor:pointer}button:hover{background:#343954}input[type=checkbox]{accent-color:#85dfc9}input[type=search]{width:245px}label{display:block;margin:15px 0}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{font-size:14px;text-align:right;padding:11px 5px;border-bottom:1px solid #24273a}th{color:#adaec9;font-weight:500}td:first-child,th:first-child{text-align:left;width:44%}td:nth-child(2){width:28%}em{display:block;height:9px;background:#8bdfcc;border-radius:3px}tr:first-child em{background:#bdaaff}a{color:#9ee7d6}footer{font-size:14px}summary{cursor:pointer}#focus{color:#c7baff}#plot{margin-bottom:16px}@media(max-width:700px){.k{grid-template-columns:1fr 1fr}td:nth-child(2),th:nth-child(2){display:none}td,th{font-size:12px}b{font-size:26px}header{font-size:12px}}
-</style>
-<main><header><span>/// FEDERICO RAMOS &nbsp; / &nbsp; DATOS ABIERTOS</span><span id="cut"></span></header>
-<h1>PEP <i>Uruguay</i></h1><p>¿Cómo se distribuyen los registros de personas políticamente expuestas entre las instituciones del país?</p>
-<p><a href="https://federicoramos67.github.io/Analisis-PEP-Uruguay/analisis.html">Explorar el laboratorio avanzado, informe y simulación →</a></p>
-<section class="k" id="kpis"></section>
-<section><div class="row"><h2>Distribución institucional</h2><input id="query" type="search" placeholder="Buscar organismo…" aria-label="Buscar organismo"></div>
-<label><input type="checkbox" id="merge"> Agrupar la variante «SEGRIDAD» del MTSS</label>
-<p id="focus" aria-live="polite"></p>
-<table id="plot"><thead><tr><th>Organismo según la fuente</th><th>Escala relativa al máximo</th><th>Filas</th><th>% nacional</th><th id="delta" hidden>Variación</th></tr></thead><tbody id="list"></tbody></table>
-<nav><button id="more">Ver todas las etiquetas</button><small id="counts"></small></nav>
-</section>
-<section><h2>Calidad y alcance</h2><p id="quality"></p>
-<p>La unidad es una fila. La proporción indica el peso dentro de la lista nacional, no el porcentaje de funcionarios de cada organismo. La condición de PEP no implica una conducta ilícita.</p>
-<details><summary>Fuente y huella del CSV</summary><p><a id="source">SENACLAFT · Descargar el CSV original con datos personales</a></p><code style="overflow-wrap:anywhere" id="hash"></code></details></section>
-<section><small>LABORATORIO &nbsp; / &nbsp; DATOS SINTÉTICOS</small><h2>¿Qué cambia al subir el umbral de alerta?</h2>
-<p>300 operaciones inventadas, 20 marcadas de antemano como eventos de prueba. La regla compara el importe con una referencia ficticia. Este ejercicio no utiliza personas ni transacciones de la lista PEP.</p>
-<label>Importe mínimo frente a la referencia <select id="threshold"><option value="3">3 veces</option><option selected value="4">4 veces</option><option value="5">5 veces</option></select></label>
-<div class="k" id="lab"></div><p>El resultado depende del generador. No constituye una recomendación operativa.</p></section>
-<footer>Fuente institucional · SENACLAFT, Catálogo de Datos Abiertos de Uruguay. Procesamiento propio. <a href="https://catalogodatos.gub.uy/dataset/bcf06dc6-c41e-4307-b466-8168e7556542/resource/fdb17214-13a8-4604-acec-b11a1c612957">Ficha y licencia</a></footer></main>
+:root{color-scheme:dark;--bg:#101827;--panel:#182438;--line:#2d405b;--fg:#f1f5f9;--muted:#a2b5d0;--accent:#93c5fd;--blue:#426ba8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,Segoe UI,sans-serif}main{max-width:1240px;margin:auto;padding:34px 5% 64px}header{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:24px}.brand{font:700 13px/1.4 system-ui;letter-spacing:2px;color:var(--accent)}nav{display:flex;gap:24px;flex-wrap:wrap}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}h1{font-size:clamp(38px,6vw,76px);letter-spacing:-.057em;line-height:1.05;margin:44px 0 18px}h2{font-size:26px;line-height:1.2;letter-spacing:-.03em;margin:0 0 12px}p{color:var(--muted);max-width:850px;margin:8px 0 18px}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}.kpi,.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}.kpi strong{font-size:clamp(28px,4vw,44px);letter-spacing:-.04em;color:var(--accent);display:block;line-height:1.15}.kpi span,small{color:var(--muted)}section{margin-top:24px}.bars{display:grid;gap:16px;margin-top:24px}.barhead{display:flex;justify-content:space-between;gap:12px}.bar{height:9px;border-radius:3px;background:#23354e;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#426ba8,#93c5fd)}.notice{background:#16273c;border-left:3px solid #93c5fd;padding:16px 20px;margin:22px 0;color:#dce8fa}.controls{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}input,select{font:inherit;color:var(--fg);background:#101827;border:1px solid #47617e;border-radius:7px;padding:11px;max-width:100%}input{flex:1;min-width:160px}.table{overflow:auto}table{width:100%;border-collapse:collapse;min-width:730px}th,td{padding:15px 12px;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.money{color:#c4dcff;font-weight:700}.org{font-size:12px;color:var(--muted);display:block}.method{display:grid;grid-template-columns:1fr 1fr;gap:20px}.method div{padding:12px 0;border-top:1px solid var(--line)}footer{margin-top:38px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;overflow-wrap:anywhere}@media(max-width:700px){main{padding:24px 18px}.kpis{grid-template-columns:1fr 1fr}.kpi:last-child{grid-column:span 2}.panel,.kpi{padding:18px}.method{grid-template-columns:1fr}h1{margin-top:30px}}
+</style></head><body><main>
+<header><div class="brand">FEDE FACTORY / DATA INTELLIGENCE</div><nav><a href="#cargos">Cargos</a><a href="#remuneraciones">Remuneraciones</a><a href="#metodo">Metodología</a></nav></header>
+<h1>PEP Uruguay</h1><p>Exposición política y remuneraciones públicas. Un estudio de los cargos registrados por SENACLAFT y sus referencias salariales oficiales.</p>
+<div class="kpis"><div class="kpi"><span>Registros PEP analizados</span><strong id="total"></strong></div><div class="kpi"><span>Filas con referencia salarial por cargo</span><strong id="matched"></strong><small id="pct"></small></div><div class="kpi"><span>Sin referencia salarial vinculada</span><strong id="unmatched"></strong><small>Pendiente de ampliar las fuentes</small></div></div>
+<section class="panel" id="cargos"><h2>Distribución funcional de los cargos</h2><p>Clasificación descriptiva por denominación e institución. No asigna niveles de riesgo ni mide influencia individual.</p><div class="bars" id="bars"></div></section>
+<section class="panel" id="remuneraciones"><h2>Referencias salariales oficiales · 2026</h2><p>Importes mensuales brutos del cargo, no sueldos efectivos de las personas registradas. La tabla es un piloto, no una cobertura nacional completa.</p><div class="controls"><input id="search" type="search" aria-label="Buscar cargo u organismo" placeholder="Buscar cargo u organismo"><select id="filter" aria-label="Filtrar institución"><option value="">Todas las instituciones</option></select><select id="sort" aria-label="Ordenar"><option value="salary">Mayor referencia publicada</option><option value="rows">Mayor cantidad de registros</option></select></div><div class="table"><table><thead><tr><th>Cargo de referencia</th><th class="num">Filas PEP</th><th class="num">UYU / mes</th><th>Fuente / período</th></tr></thead><tbody id="table"></tbody></table></div><p id="count" aria-live="polite"></p><div class="notice">La lista puede incluir funciones ejercidas anteriormente. Una denominación coincidente no demuestra que su titular siga en ejercicio ni que cobre el importe indicado. Los intervalos judiciales reúnen ejemplos de escalas con convenio (enero) y sin convenio (julio); no son el sueldo de un titular ni límites universales.</div></section>
+<section class="panel" id="metodo"><h2>Metodología y alcance</h2><div class="method"><div><b>01 · Fuente PEP</b><p>CSV de SENACLAFT, corte del recurso: <span id="fecha"></span>; se contabilizan filas. No se publican cédulas ni nombres en estos resultados.</p></div><div><b>02 · Cruce de cargos</b><p>Reglas explícitas de organismo y denominación; se excluyen los cargos ambiguos del cruce salarial.</p></div><div><b>03 · Remuneraciones</b><p>Fuentes de Presidencia, MTSS y Poder Judicial. Las bases y vigencias se indican por cada fila; no son conceptos idénticos en todos los organismos.</p></div><div><b>04 · Interpretación</b><p>El análisis no contiene cuentas bancarias ni transacciones; la exposición política no evidencia delito. No se estima riesgo individual.</p></div></div><a href="https://www.impo.com.uy/bases/leyes/19574-2017/19">Ley 19.574 · Debida diligencia intensificada</a> · <a href="https://www.impo.com.uy/bases/leyes/19574-2017/20">Definición PEP</a></section>
+<footer><a id="source" href="https://catalogodatos.gub.uy/dataset/senaclaft-personas_expuestas_politicamente">Catálogo oficial SENACLAFT</a> · <a href="exposicion.json">Datos agregados y referencias</a> · <a href="informe.pdf">Informe ejecutivo</a> · <a href="https://github.com/federicoramos67/Analisis-PEP-Uruguay">Código y documentación</a><p id="hash"></p></footer></main>
 <script>
 const D={
+  "version": "3.0",
+  "fuente_pep": "https://catalogodatos.gub.uy/dataset/bcf06dc6-c41e-4307-b466-8168e7556542/resource/fdb17214-13a8-4604-acec-b11a1c612957/download/lista-actualizada-de-pep.csv",
+  "sha256": "7c7b48fa2a4afa6873ab6bd84fa59fa913c59ce94807775d100b22dcba0ad2f4",
+  "fecha_recurso": "2026-12-10",
   "filas": 5595,
   "identificadores": 5594,
-  "repetidos": 1,
-  "duplicados": 0,
-  "vacios": {
-    "CI": 0,
-    "NOMBRE": 0,
-    "CARGO": 1,
-    "ORGANISMO": 0
-  },
-  "organismos": {
-    "PODER JUDICIAL": 623,
-    "PODER LEGISLATIVO": 424,
-    "FISCALIA GENERAL DE LA NACION": 405,
-    "MINISTERIO DE RELACIONES EXTERIORES (MRREE)": 249,
-    "MINISTERIO DEL INTERIOR (MI)": 239,
-    "JUNTA DEPARTAMENTAL DE CANELONES": 182,
-    "JUNTA DEPARTAMENTAL DE PAYSANDU": 174,
-    "MINISTERIO DE ECONOMIA Y FINANZAS (MEF)": 159,
-    "INTENDENCIA DE CANELONES": 125,
-    "BANCO DE PREVISION SOCIAL (BPS)": 104,
-    "INSTITUTO DEL NIÑO Y DEL ADOLESCENTE DEL URUGUAY (INAU)": 92,
-    "BANCO DE SEGUROS DEL ESTADO (BSE)": 89,
-    "JUNTA DEPARTAMENTAL DE MALDONADO": 89,
-    "JUNTA DEPARTAMENTAL DE SAN JOSE": 86,
-    "INTENDENCIA DE SORIANO": 77,
-    "INTENDENCIA DE COLONIA": 74,
-    "ADMINISTRACION NACIONAL COMBUSTIBLES ALCOHOL Y PORTLAND (ANCAP)": 73,
-    "MINISTERIO DE SALUD PUBLICA (MSP)": 70,
-    "ADMINISTRACION NACIONAL DE EDUCACION PUBLICA (ANEP)": 69,
-    "JUNTA DEPARTAMENTAL DE CERRO LARGO": 68,
-    "BANCO DE LA REPUBLICA ORIENTAL DEL URUGUAY (BROU)": 67,
-    "INTENDENCIA DE FLORIDA": 63,
-    "PRESIDENCIA DE LA REPUBLICA": 63,
-    "JUNTA DEPARTAMENTAL DE MONTEVIDEO": 60,
-    "JUNTA DEPARTAMENTAL DE SALTO": 59,
-    "JUNTA DEPARTAMENTAL DE ROCHA": 57,
-    "JUNTA DEPARTAMENTAL DE FLORES": 55,
-    "JUNTA DEPARTAMENTAL DE LAVALLEJA": 55,
-    "JUNTA DEPARTAMENTAL DE RIO NEGRO": 54,
-    "JUNTA DEPARTAMENTAL DE COLONIA": 53,
-    "JUNTA DEPARTAMENTAL DE SORIANO": 51,
-    "JUNTA DEPARTAMENTAL DE TACUAREMBO": 51,
-    "ADMINISTRACION NACIONAL DE TELECOMUNICACIONES (ANTEL)": 47,
-    "MINISTERIO DE EDUCACION Y CULTURA (MEC)": 44,
-    "MINISTERIO DE DEFENSA NACIONAL (MDN)": 42,
-    "INTENDENCIA DE CERRO LARGO": 41,
-    "BANCO CENTRAL DEL URUGUAY (BCU)": 40,
-    "INTENDENCIA DE RIO NEGRO": 39,
-    "ADMINISTRACION NACIONAL DE PUERTOS (ANP)": 38,
-    "UNIVERSIDAD DE LA REPUBLICA (UDELAR)": 38,
-    "INTENDENCIA DE MONTEVIDEO": 37,
-    "INTENDENCIA DE SAN JOSE": 37,
-    "AGENCIA NACIONAL DE VIVIENDA (ANV)": 34,
-    "ADMINISTRACION NACIONAL DE USINAS Y TRASMISIONES ELECTRICAS (UTE)": 33,
-    "JUNTA DEPARTAMENTAL DE ARTIGAS": 33,
-    "JUNTA DEPARTAMENTAL DE DURAZNO": 33,
-    "INSTITUTO NACIONAL DE VITIVINICULTURA (INAVI)": 31,
-    "JUNTA DEPARTAMENTAL DE FLORIDA": 31,
-    "MINISTERIO DE DESARROLLO SOCIAL (MIDES)": 31,
-    "FONDO DE SOLIDARIDAD": 30,
-    "INSTITUTO NACIONAL DE COLONIZACION": 28,
-    "JUNTA DEPARTAMENTAL DE RIVERA": 28,
-    "INTENDENCIA DE TACUAREMBO": 27,
-    "JUNTA DEPARTAMENTAL DE TREINTA Y TRES": 27,
-    "INTENDENCIA DE ROCHA": 26,
-    "MINISTERIO DE INDUSTRIA, ENERGIA Y MINERIA (MIEM)": 26,
-    "INSTITUTO NACIONAL DE EMPLEO Y FORMACION PROFESIONAL (INEFOP)": 25,
-    "INTENDENCIA DE FLORES": 25,
-    "INTENDENCIA DE SALTO": 25,
-    "MINISTERIO DE GANADERIA, AGRICULTURA Y PESCA (MGAP)": 25,
-    "ADMINISTRACION NACIONAL DE CORREOS (ANC)": 24,
-    "INTENDENCIA DE MALDONADO": 24,
-    "TRIBUNAL DE CUENTAS (TC)": 19,
-    "MINISTERIO DE TRANSPORTE Y OBRAS PUBLICAS (MTOP)": 18,
-    "MINISTERIO DE VIVIENDA Y ORDENAMIENTO TERRITORIAL (MVOT)": 18,
-    "CAJA DE JUBILACIONES Y PENSIONES DE PROFESIONALES UNIVERSITARIOS": 17,
-    "MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL (MTSS)": 17,
-    "ADMINISTRACION DE LOS SERVICIOS DE SALUD DEL ESTADO (ASSE)": 16,
-    "CAJA DE JUBILACIONES Y PENSIONES BANCARIAS": 16,
-    "INTENDENCIA DE TREINTA Y TRES": 16,
-    "CORTE ELECTORAL": 14,
-    "INTENDENCIA DE LAVALLEJA": 14,
-    "OBRAS SANITARIAS DEL ESTADO (OSE)": 14,
-    "TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO (TCA)": 14,
-    "INTENDENCIA DE RIVERA": 13,
-    "MINISTERIO DE AMBIENTE": 13,
-    "COMISION HONORARIA PARA LA LUCHA ANTITUBERCULOSA Y ENFERMEDADES PREVALENTES (CHLAEP)": 11,
-    "LABORATORIO TECNOLOGICO DEL URUGUAY (LATU)": 11,
-    "BANCO HIPOTECARIO DEL URUGUAY (BHU)": 10,
-    "INTENDENCIA DE DURAZNO": 10,
-    "INSTITUTO URUGUAYO DE METEOROLOGIA (INUMET)": 9,
-    "UNIDAD REGULADORA DE SERVICIOS DE ENERGIA Y AGUA (URSEA)": 9,
-    "COMISION HONORARIA DE LUCHA CONTRA EL CANCER": 8,
-    "FONDO DE FINANCIAMIENTO Y DESARROLLO SUSTENTABLE DE LA ACTIVIDAD LECHERA (FFDSAL)": 8,
-    "FONDO NACIONAL DE MUSICA": 8,
-    "INTENDENCIA DE PAYSANDU": 8,
-    "MINISTERIO DE TURISMO": 8,
-    "CORPORACION NACIONAL PARA EL DESARROLLO (CND)": 7,
-    "INSTITUTO NACIONAL DE INCLUSION SOCIAL ADOLESCENTE (INISA)": 7,
-    "INSTITUTO NACIONAL DE LA LECHE (INALE)": 7,
-    "INSTITUTO PLAN AGROPECUARIO": 7,
-    "AGENCIA NACIONAL DE INVESTIGACION E INNOVACION (ANII)": 6,
-    "CAJA NOTARIAL": 6,
-    "CENTRO URUGUAYO DE IMAGENOLOGIA MOLECULAR (CUDIM)": 6,
-    "CHASSFOSE": 6,
-    "COMISION HONORARIA PARA LA SALUD CARDIOVASCULAR": 6,
-    "INSTITUTO NACIONAL DEL COOPERATIVISMO (INACOOP)": 6,
-    "INTENDENCIA DE ARTIGAS": 6,
-    "UNIVERSIDAD TECNOLOGICA DEL URUGUAY (UTEC)": 6,
-    "ADMINISTRACION FERROCARILES DEL ESTADO (AFE)": 5,
-    "AGENCIA NACIONAL DE DESARROLLO (ANDE)": 5,
-    "CORPORACION DE PROTECCION DEL AHORRO BANCARIO (COPAB)": 5,
-    "PARQUE CIENTIFICO Y TECNOLOGICO DE PANDO": 5,
-    "COLEGIO MEDICO DEL URUGUAY": 4,
-    "INSTITUTO NACIONAL DE INVESTIGACION AGROPECUARIA (INIA)": 4,
-    "JUNTA DE TRANSPARENCIA Y ETICA PUBLICA (JUTEP)": 4,
-    "CENTRO CEIBAL": 3,
-    "COMISION NACIONAL HONORARIA DE LA DISCAPACIDAD": 3,
-    "CONSEJO DE CAPACITACION PROFESIONAL (COCAP)": 3,
-    "DIRECCION NACIONAL DE IMPRESIONES Y PUBLICACIONES OFICIALES (IMPO)": 3,
-    "FONDO DE CESANTIA Y RETIRO (FOCER)": 3,
-    "INSTITUTO DE REGULACION Y CONTROL DEL CANNABIS (IRCCA)": 3,
-    "UNIDAD ALIMENTARIA METROPOLITANA (UAM)": 3,
-    "UNIDAD REGULADORA DE SERVICIOS DE COMUNICACIONES (URSEC)": 3,
-    "ADMINISTRACION DEL MERCADO ELECTRICO (ADME)": 2,
-    "FONDO NACIONAL DE RECURSOS (FNR)": 2,
-    "INSTITUTO NACIONAL DE CARNES": 2,
-    "INSTITUTO NACIONAL DE SEMILLAS (INASE)": 2,
-    "PODER EJECUTIVO": 2,
-    "URUGUAY XXI": 2,
-    "INSTITUTO NACIONAL DE CALIDAD": 1,
-    "INSTITUTO NACIONAL DE EVALUACION EDUCATIVA (INEED)": 1,
-    "MINISTERIO DE TRABAJO Y SEGRIDAD SOCIAL (MTSS)": 1,
-    "ORGANISMO URUGUAYO DE ACREDITACION": 1
-  },
-  "fuente": "https://catalogodatos.gub.uy/dataset/bcf06dc6-c41e-4307-b466-8168e7556542/resource/fdb17214-13a8-4604-acec-b11a1c612957/download/lista-actualizada-de-pep.csv",
-  "fecha": "2026-12-10",
-  "sha256": "7c7b48fa2a4afa6873ab6bd84fa59fa913c59ce94807775d100b22dcba0ad2f4",
-  "simulacion": [
+  "familias": [
+    [
+      "Dirección y conducción institucional",
+      1706
+    ],
+    [
+      "Autoridades territoriales",
+      1392
+    ],
+    [
+      "Otros cargos / revisión",
+      895
+    ],
+    [
+      "Magistratura judicial",
+      584
+    ],
+    [
+      "Representación legislativa",
+      405
+    ],
+    [
+      "Función fiscal",
+      399
+    ],
+    [
+      "Función diplomática",
+      162
+    ],
+    [
+      "Conducción del Ejecutivo",
+      51
+    ],
+    [
+      "Cargo no informado",
+      1
+    ]
+  ],
+  "referencias": [
     {
-      "umbral": 3,
-      "aciertos": 13,
-      "falsas": 94,
-      "omitidas": 7
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Presidente de la República",
+      "filas_pep": 2,
+      "referencia_uyu": "1117165.67",
+      "fuente": "presidente",
+      "alias": [
+        "PRESIDENTE DE LA REPUBLICA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "1117165.67",
+      "fuente_alternativa": null
     },
     {
-      "umbral": 4,
-      "aciertos": 13,
-      "falsas": 58,
-      "omitidas": 7
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Ministro de la Suprema Corte de Justicia",
+      "filas_pep": 7,
+      "referencia_uyu": "476884",
+      "fuente": "judicial",
+      "alias": [
+        "MINISTRO SUPREMA CORTE DE JUSTICIA"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "433335",
+      "fuente_alternativa": "judicial_alt"
     },
     {
-      "umbral": 5,
-      "aciertos": 7,
-      "falsas": 0,
-      "omitidas": 13
+      "organismo": "MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL (MTSS)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "399347",
+      "fuente": "mtss",
+      "alias": [
+        "MINISTRO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Ministro de Tribunal de Apelaciones",
+      "filas_pep": 65,
+      "referencia_uyu": "370193",
+      "fuente": "judicial",
+      "alias": [
+        "MINISTRO TRIBUNAL DE APELACIONES",
+        "MINISTRO TRIB.APELA.",
+        "MINISTRO TRIB.APELA.(SUPL)"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "336458",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL (MTSS)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 1,
+      "referencia_uyu": "339445",
+      "fuente": "mtss",
+      "alias": [
+        "SUBSECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Juez letrado (capital / interior)",
+      "filas_pep": 346,
+      "referencia_uyu": "329109",
+      "fuente": "judicial",
+      "alias": [
+        "JUEZ LETRADO"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "261764",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Secretaría Nacional de Drogas",
+      "filas_pep": 1,
+      "referencia_uyu": "259575.48",
+      "fuente": "presidencia",
+      "alias": [
+        "SECRETARIO NACIONAL DE DROGAS"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "259575.48",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Secretaría Nacional Antilavado",
+      "filas_pep": 2,
+      "referencia_uyu": "259575.48",
+      "fuente": "presidencia",
+      "alias": [
+        "SECRETARIO NACIONAL ANTILAVADO",
+        "SECRETARIA NACIONAL ANTILAVADO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "259575.48",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Juez de paz (categorías de la escala)",
+      "filas_pep": 158,
+      "referencia_uyu": "246943",
+      "fuente": "judicial",
+      "alias": [
+        "JUEZ DE PAZ"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "132457",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Juez de conciliación",
+      "filas_pep": 5,
+      "referencia_uyu": "246943",
+      "fuente": "judicial",
+      "alias": [
+        "JUEZ DE CONCILIACION"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "224416",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Juez de faltas",
+      "filas_pep": 3,
+      "referencia_uyu": "246943",
+      "fuente": "judicial",
+      "alias": [
+        "JUEZ DE FALTAS"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "224416",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Dirección de la Agencia Reguladora de Compras Estatales",
+      "filas_pep": 1,
+      "referencia_uyu": "239608.13",
+      "fuente": "presidencia",
+      "alias": [
+        "DIRECTORA AGENCIA REGULADORA DE COMPRAS ESTATALES"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "239608.13",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Dirección de la Agencia de Monitoreo y Evaluación de Políticas Públicas",
+      "filas_pep": 1,
+      "referencia_uyu": "239608.13",
+      "fuente": "presidencia",
+      "alias": [
+        "DIRECTOR AGENCIA DE MONITOREO Y EVALUACION DE POLITICAS PUBLICAS"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "239608.13",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Secretaría Nacional de Ciencia y Valorización del Conocimiento",
+      "filas_pep": 1,
+      "referencia_uyu": "239608.13",
+      "fuente": "presidencia",
+      "alias": [
+        "SECRETARIA NACIONAL DE CIENCIA Y VALORIZACION DEL CONOCIMIENTO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "239608.13",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Subdirección de la Agencia Reguladora de Compras Estatales",
+      "filas_pep": 1,
+      "referencia_uyu": "219640.79",
+      "fuente": "presidencia",
+      "alias": [
+        "SUB-DIRECTORA AGENCIA REGULADORA DE COMPRAS ESTATALES"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "219640.79",
+      "fuente_alternativa": null
     }
-  ]
+  ],
+  "filas_con_referencia": 596,
+  "sin_referencia": 4999,
+  "fuentes": {
+    "presidente": {
+      "url": "https://www.gub.uy/presidencia/sites/presidencia/files/2026-10/04%20Retribuci%C3%B3n%20Presidente%20de%20la%20Rep%C3%BAblica%202026.pdf",
+      "fecha": "2026",
+      "base": "Total de haberes, incluye gastos de representación"
+    },
+    "presidencia": {
+      "url": "https://www.gub.uy/presidencia/sites/presidencia/files/2026-10/02%20Estructura%20salarial%20escalafones%20P%20y%20Q%202026.pdf",
+      "fecha": "2026-01",
+      "base": "Retribución de escalafones P y Q"
+    },
+    "mtss": {
+      "url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/recursos-humanos/remuneraciones-mensuales-del-inciso",
+      "fecha": "2026-04-01",
+      "base": "Total nominal mensual"
+    },
+    "judicial_alt": {
+      "url": "https://www.poderjudicial.gub.uy/sites/default/files/2026-09/Escalaf%C3%B3n%20I%20Magistrados-%20Sin%20convenio.pdf",
+      "fecha": "2026-07-01",
+      "base": "Nominal con compensaciones, sin convenio"
+    },
+    "judicial": {
+      "url": "https://www.poderjudicial.gub.uy/sites/default/files/2026-06/Escalaf%C3%B3n%20I%20y%20Q%20Magistrados%20y%20Particular%20Confianza%20-%20Con%20Convenio.pdf",
+      "fecha": "2026-01-01",
+      "base": "Nominal con compensaciones, escenario con convenio; no asignado a titulares"
+    }
+  }
 };
-const $=id=>document.getElementById(id),num=n=>n.toLocaleString('es-UY'),pct=n=>(100*n/D.filas).toFixed(2).replace('.',',')+' %';
-const canon=s=>s.toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-function metrics(id,pairs){$(id).replaceChildren();for(const [key,value] of pairs){const el=document.createElement('div'),b=document.createElement('b');b.textContent=num(value);el.append(b,key);$(id).append(el)}}
-$('cut').textContent='CORTE CSV  /  '+D.fecha;$('source').href=D.fuente;$('hash').textContent=D.sha256;
-$('quality').textContent='Identificadores repetidos: '+D.repetidos+' · Filas idénticas tras normalizar: '+D.duplicados+' · Cargos vacíos: '+D.vacios.CARGO+'. No se eliminan registros por coincidencia de identificador.';
-let all=false;
-function group(obj){const m=new Map();for(const [key,v] of Object.entries(obj)){const k=$('merge').checked?key.replace('MINISTERIO DE TRABAJO Y SEGRIDAD SOCIAL (MTSS)','MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL (MTSS)'):key;m.set(k,(m.get(k)||0)+v)}return m}
-function draw(){
- const m=group(D.organismos),d=group(D.cambio||{}),size=m.size;
- for(const k of d.keys())if(!m.has(k))m.set(k,0);
- const items=[...m].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])),top=items.slice(0,3).reduce((s,r)=>s+r[1],0);
- metrics('kpis',[['Registros',D.filas],['Identificadores distintos',D.identificadores],['Etiquetas actuales',size],['Tres primeras',pct(top)]]);
- const rows=items.filter(([k])=>canon(k).includes(canon($('query').value.trim()))),shown=all?rows:rows.slice(0,10);
- $('focus').textContent=num(rows.reduce((s,r)=>s+r[1],0))+' registros en la selección · '+pct(rows.reduce((s,r)=>s+r[1],0))+' del total nacional';
- $('delta').hidden=!D.cambio;if(D.cambio)$('delta').textContent='Cambio desde '+D.desde;
- $('list').replaceChildren();
- for(const [k,v] of shown){let r=$('list').insertRow();r.insertCell().textContent=k;let bar=document.createElement('em');bar.style.width=100*v/items[0][1]+'%';r.insertCell().append(bar);r.insertCell().textContent=num(v);r.insertCell().textContent=pct(v);if(D.cambio)r.insertCell().textContent=d.get(k)||0}
- $('more').hidden=rows.length<=10;$('more').textContent=all?'Mostrar las primeras 10':'Ver todas las etiquetas';$('counts').textContent=shown.length+' de '+rows.length+' etiquetas';
-}
-function simulate(){const x=D.simulacion.find(r=>r.umbral===Number($('threshold').value));metrics('lab',[['Alertas',x.aciertos+x.falsas],['Eventos detectados',x.aciertos],['Falsas alertas',x.falsas],['Eventos omitidos',x.omitidas]])}
-$('query').oninput=draw;$('merge').onchange=draw;$('more').onclick=()=>{all=!all;draw()};$('threshold').onchange=simulate;draw();simulate()
-</script></html>
+const fmt=new Intl.NumberFormat('es-UY'), cash=new Intl.NumberFormat('es-UY',{style:'currency',currency:'UYU',maximumFractionDigits:2});
+const el=id=>document.getElementById(id);
+function add(parent,tag,text,cls){const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;parent.append(n);return n}
+el('total').textContent=fmt.format(D.filas);el('matched').textContent=fmt.format(D.filas_con_referencia);el('pct').textContent=(100*D.filas_con_referencia/D.filas).toLocaleString('es-UY',{maximumFractionDigits:2})+' % de cobertura';el('unmatched').textContent=fmt.format(D.sin_referencia);
+for(const [name,n] of D.familias){const d=add(el('bars'),'div','');const head=add(d,'div','','barhead');add(head,'span',name);add(head,'b',fmt.format(n)+' · '+(100*n/D.filas).toLocaleString('es-UY',{maximumFractionDigits:1})+' %');const bar=add(d,'div','','bar');add(bar,'i','').style.width=(100*n/D.familias[0][1])+'%'}
+const orgs=[...new Set(D.referencias.map(x=>x.organismo))].sort();for(const org of orgs){const o=add(el('filter'),'option',org);o.value=org}
+function draw(){let q=el('search').value.toLocaleLowerCase('es'), f=el('filter').value;let rows=D.referencias.filter(x=>(!f||x.organismo===f)&&(x.cargo+' '+x.organismo).toLocaleLowerCase('es').includes(q));rows.sort((a,b)=>el('sort').value==='rows'?b.filas_pep-a.filas_pep:Number(b.referencia_uyu)-Number(a.referencia_uyu));el('table').replaceChildren();for(const x of rows){const tr=add(el('table'),'tr','');let t=add(tr,'td',x.cargo);add(t,'span',x.organismo,'org');add(tr,'td',fmt.format(x.filas_pep),'num');add(tr,'td',(x.referencia_min_uyu!==x.referencia_uyu?cash.format(Number(x.referencia_min_uyu))+' – ':'')+cash.format(Number(x.referencia_uyu)),'num money');let s=D.fuentes[x.fuente], td=add(tr,'td','');let a=add(td,'a',s.fecha+' · documento');a.href=s.url;add(td,'span',s.base,'org');if(x.fuente_alternativa){const alt=D.fuentes[x.fuente_alternativa];let z=add(td,'a',alt.fecha+' · sin convenio');z.href=alt.url;}}el('count').textContent=rows.length+' referencias de '+D.referencias.length}
+for(const id of ['search','filter','sort'])el(id).addEventListener('input',draw);draw();el('fecha').textContent=D.fecha_recurso||'no verificado';el('hash').textContent='SHA-256 del CSV: '+D.sha256;
+</script></body></html>

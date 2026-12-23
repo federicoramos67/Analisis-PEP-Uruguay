@@ -1,0 +1,275 @@
+{
+  "version": "3.0",
+  "fuente_pep": "https://catalogodatos.gub.uy/dataset/bcf06dc6-c41e-4307-b466-8168e7556542/resource/fdb17214-13a8-4604-acec-b11a1c612957/download/lista-actualizada-de-pep.csv",
+  "sha256": "7c7b48fa2a4afa6873ab6bd84fa59fa913c59ce94807775d100b22dcba0ad2f4",
+  "fecha_recurso": "2026-12-10",
+  "filas": 5595,
+  "identificadores": 5594,
+  "familias": [
+    [
+      "Dirección y conducción institucional",
+      1706
+    ],
+    [
+      "Autoridades territoriales",
+      1392
+    ],
+    [
+      "Otros cargos / revisión",
+      895
+    ],
+    [
+      "Magistratura judicial",
+      584
+    ],
+    [
+      "Representación legislativa",
+      405
+    ],
+    [
+      "Función fiscal",
+      399
+    ],
+    [
+      "Función diplomática",
+      162
+    ],
+    [
+      "Conducción del Ejecutivo",
+      51
+    ],
+    [
+      "Cargo no informado",
+      1
+    ]
+  ],
+  "referencias": [
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Presidente de la República",
+      "filas_pep": 2,
+      "referencia_uyu": "1117165.67",
+      "fuente": "presidente",
+      "alias": [
+        "PRESIDENTE DE LA REPUBLICA"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "1117165.67",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Ministro de la Suprema Corte de Justicia",
+      "filas_pep": 7,
+      "referencia_uyu": "476884",
+      "fuente": "judicial",
+      "alias": [
+        "MINISTRO SUPREMA CORTE DE JUSTICIA"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "433335",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL (MTSS)",
+      "cargo": "Ministro de Estado",
+      "filas_pep": 2,
+      "referencia_uyu": "399347",
+      "fuente": "mtss",
+      "alias": [
+        "MINISTRO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "399347",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Ministro de Tribunal de Apelaciones",
+      "filas_pep": 65,
+      "referencia_uyu": "370193",
+      "fuente": "judicial",
+      "alias": [
+        "MINISTRO TRIBUNAL DE APELACIONES",
+        "MINISTRO TRIB.APELA.",
+        "MINISTRO TRIB.APELA.(SUPL)"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "336458",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL (MTSS)",
+      "cargo": "Subsecretario de Estado",
+      "filas_pep": 1,
+      "referencia_uyu": "339445",
+      "fuente": "mtss",
+      "alias": [
+        "SUBSECRETARIO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "339445",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Juez letrado (capital / interior)",
+      "filas_pep": 346,
+      "referencia_uyu": "329109",
+      "fuente": "judicial",
+      "alias": [
+        "JUEZ LETRADO"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "261764",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Secretaría Nacional de Drogas",
+      "filas_pep": 1,
+      "referencia_uyu": "259575.48",
+      "fuente": "presidencia",
+      "alias": [
+        "SECRETARIO NACIONAL DE DROGAS"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "259575.48",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Secretaría Nacional Antilavado",
+      "filas_pep": 2,
+      "referencia_uyu": "259575.48",
+      "fuente": "presidencia",
+      "alias": [
+        "SECRETARIO NACIONAL ANTILAVADO",
+        "SECRETARIA NACIONAL ANTILAVADO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "259575.48",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Juez de paz (categorías de la escala)",
+      "filas_pep": 158,
+      "referencia_uyu": "246943",
+      "fuente": "judicial",
+      "alias": [
+        "JUEZ DE PAZ"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "132457",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Juez de conciliación",
+      "filas_pep": 5,
+      "referencia_uyu": "246943",
+      "fuente": "judicial",
+      "alias": [
+        "JUEZ DE CONCILIACION"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "224416",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "PODER JUDICIAL",
+      "cargo": "Juez de faltas",
+      "filas_pep": 3,
+      "referencia_uyu": "246943",
+      "fuente": "judicial",
+      "alias": [
+        "JUEZ DE FALTAS"
+      ],
+      "tipo": "referencia_condicional",
+      "referencia_min_uyu": "224416",
+      "fuente_alternativa": "judicial_alt"
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Dirección de la Agencia Reguladora de Compras Estatales",
+      "filas_pep": 1,
+      "referencia_uyu": "239608.13",
+      "fuente": "presidencia",
+      "alias": [
+        "DIRECTORA AGENCIA REGULADORA DE COMPRAS ESTATALES"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "239608.13",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Dirección de la Agencia de Monitoreo y Evaluación de Políticas Públicas",
+      "filas_pep": 1,
+      "referencia_uyu": "239608.13",
+      "fuente": "presidencia",
+      "alias": [
+        "DIRECTOR AGENCIA DE MONITOREO Y EVALUACION DE POLITICAS PUBLICAS"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "239608.13",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Secretaría Nacional de Ciencia y Valorización del Conocimiento",
+      "filas_pep": 1,
+      "referencia_uyu": "239608.13",
+      "fuente": "presidencia",
+      "alias": [
+        "SECRETARIA NACIONAL DE CIENCIA Y VALORIZACION DEL CONOCIMIENTO"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "239608.13",
+      "fuente_alternativa": null
+    },
+    {
+      "organismo": "PRESIDENCIA DE LA REPUBLICA",
+      "cargo": "Subdirección de la Agencia Reguladora de Compras Estatales",
+      "filas_pep": 1,
+      "referencia_uyu": "219640.79",
+      "fuente": "presidencia",
+      "alias": [
+        "SUB-DIRECTORA AGENCIA REGULADORA DE COMPRAS ESTATALES"
+      ],
+      "tipo": "referencia_del_cargo",
+      "referencia_min_uyu": "219640.79",
+      "fuente_alternativa": null
+    }
+  ],
+  "filas_con_referencia": 596,
+  "sin_referencia": 4999,
+  "fuentes": {
+    "presidente": {
+      "url": "https://www.gub.uy/presidencia/sites/presidencia/files/2026-10/04%20Retribuci%C3%B3n%20Presidente%20de%20la%20Rep%C3%BAblica%202026.pdf",
+      "fecha": "2026",
+      "base": "Total de haberes, incluye gastos de representación"
+    },
+    "presidencia": {
+      "url": "https://www.gub.uy/presidencia/sites/presidencia/files/2026-10/02%20Estructura%20salarial%20escalafones%20P%20y%20Q%202026.pdf",
+      "fecha": "2026-01",
+      "base": "Retribución de escalafones P y Q"
+    },
+    "mtss": {
+      "url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/recursos-humanos/remuneraciones-mensuales-del-inciso",
+      "fecha": "2026-04-01",
+      "base": "Total nominal mensual"
+    },
+    "judicial_alt": {
+      "url": "https://www.poderjudicial.gub.uy/sites/default/files/2026-09/Escalaf%C3%B3n%20I%20Magistrados-%20Sin%20convenio.pdf",
+      "fecha": "2026-07-01",
+      "base": "Nominal con compensaciones, sin convenio"
+    },
+    "judicial": {
+      "url": "https://www.poderjudicial.gub.uy/sites/default/files/2026-06/Escalaf%C3%B3n%20I%20y%20Q%20Magistrados%20y%20Particular%20Confianza%20-%20Con%20Convenio.pdf",
+      "fecha": "2026-01-01",
+      "base": "Nominal con compensaciones, escenario con convenio; no asignado a titulares"
+    }
+  }
+}
