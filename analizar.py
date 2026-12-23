@@ -45,13 +45,21 @@ def summarize(raw):
                 organismos=dict(sorted(groups.items(), key=lambda kv: (-kv[1],kv[0]))))
 
 
+def public_aggregate(data):
+    """Fail closed: never export unreviewed institution strings from new files."""
+    approved = json.loads((ROOT/'muestra.json').read_text(encoding='utf8'))['organismos']
+    if set(data['organismos']) - set(approved):
+        raise ValueError('Etiquetas nuevas: revisión local requerida antes de exportar')
+    return data
+
+
 def fetch():
     with urllib.request.urlopen(URL, timeout=45) as response:
         raw = response.read(15_000_001)
         if len(raw)>15_000_000:
             raise ValueError("Descarga demasiado grande")
         stamp = parsedate_to_datetime(response.headers["Last-Modified"]).date().isoformat()
-    return dict(**summarize(raw), fuente=URL, fecha=stamp,
+    return dict(**public_aggregate(summarize(raw)), fuente=URL, fecha=stamp,
                 sha256=hashlib.sha256(raw).hexdigest())
 
 

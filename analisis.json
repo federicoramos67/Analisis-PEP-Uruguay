@@ -1,0 +1,1274 @@
+{
+  "actual": 5595,
+  "historico": 857,
+  "fecha_recurso": "2026-12-10",
+  "fecha_historico": "2025-12-31",
+  "sha256": "7c7b48fa2a4afa6873ab6bd84fa59fa913c59ce94807775d100b22dcba0ad2f4",
+  "grupos": [
+    [
+      "Juntas departamentales",
+      1246
+    ],
+    [
+      "Poderes del Estado",
+      1049
+    ],
+    [
+      "Ministerios",
+      960
+    ],
+    [
+      "Otras etiquetas (sin clasificar)",
+      938
+    ],
+    [
+      "Intendencias",
+      687
+    ],
+    [
+      "Fiscalía",
+      405
+    ],
+    [
+      "Etiquetas con prefijo BANCO",
+      310
+    ]
+  ],
+  "cambios": [
+    [
+      "PODER JUDICIAL",
+      97,
+      623,
+      526
+    ],
+    [
+      "PODER LEGISLATIVO",
+      66,
+      424,
+      358
+    ],
+    [
+      "FISCALIA GENERAL DE LA NACION",
+      59,
+      405,
+      346
+    ],
+    [
+      "MINISTERIO DE RELACIONES EXTERIORES (MRREE)",
+      44,
+      249,
+      205
+    ],
+    [
+      "MINISTERIO DEL INTERIOR (MI)",
+      35,
+      239,
+      204
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE PAYSANDU",
+      20,
+      174,
+      154
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE CANELONES",
+      31,
+      182,
+      151
+    ],
+    [
+      "MINISTERIO DE ECONOMIA Y FINANZAS (MEF)",
+      31,
+      159,
+      128
+    ],
+    [
+      "INTENDENCIA DE CANELONES",
+      7,
+      125,
+      118
+    ],
+    [
+      "BANCO DE PREVISION SOCIAL (BPS)",
+      19,
+      104,
+      85
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE MALDONADO",
+      8,
+      89,
+      81
+    ],
+    [
+      "BANCO DE SEGUROS DEL ESTADO (BSE)",
+      15,
+      89,
+      74
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE SAN JOSE",
+      14,
+      86,
+      72
+    ],
+    [
+      "INSTITUTO DEL NIÑO Y DEL ADOLESCENTE DEL URUGUAY (INAU)",
+      22,
+      92,
+      70
+    ],
+    [
+      "INTENDENCIA DE COLONIA",
+      8,
+      74,
+      66
+    ],
+    [
+      "ADMINISTRACION NACIONAL DE EDUCACION PUBLICA (ANEP)",
+      7,
+      69,
+      62
+    ],
+    [
+      "INTENDENCIA DE FLORIDA",
+      4,
+      63,
+      59
+    ],
+    [
+      "INTENDENCIA DE SORIANO",
+      18,
+      77,
+      59
+    ],
+    [
+      "ADMINISTRACION NACIONAL COMBUSTIBLES ALCOHOL Y PORTLAND (ANCAP)",
+      16,
+      73,
+      57
+    ],
+    [
+      "BANCO DE LA REPUBLICA ORIENTAL DEL URUGUAY (BROU)",
+      11,
+      67,
+      56
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE CERRO LARGO",
+      13,
+      68,
+      55
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE ROCHA",
+      4,
+      57,
+      53
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE SALTO",
+      7,
+      59,
+      52
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE FLORES",
+      5,
+      55,
+      50
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE LAVALLEJA",
+      5,
+      55,
+      50
+    ],
+    [
+      "MINISTERIO DE SALUD PUBLICA (MSP)",
+      20,
+      70,
+      50
+    ],
+    [
+      "PRESIDENCIA DE LA REPUBLICA",
+      13,
+      63,
+      50
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE RIO NEGRO",
+      6,
+      54,
+      48
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE MONTEVIDEO",
+      13,
+      60,
+      47
+    ],
+    [
+      "ADMINISTRACION NACIONAL DE TELECOMUNICACIONES (ANTEL)",
+      3,
+      47,
+      44
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE COLONIA",
+      9,
+      53,
+      44
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE TACUAREMBO",
+      8,
+      51,
+      43
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE SORIANO",
+      9,
+      51,
+      42
+    ],
+    [
+      "INTENDENCIA DE CERRO LARGO",
+      3,
+      41,
+      38
+    ],
+    [
+      "MINISTERIO DE EDUCACION Y CULTURA (MEC)",
+      7,
+      44,
+      37
+    ],
+    [
+      "BANCO CENTRAL DEL URUGUAY (BCU)",
+      5,
+      40,
+      35
+    ],
+    [
+      "INTENDENCIA DE SAN JOSE",
+      3,
+      37,
+      34
+    ],
+    [
+      "MINISTERIO DE DEFENSA NACIONAL (MDN)",
+      8,
+      42,
+      34
+    ],
+    [
+      "UNIVERSIDAD DE LA REPUBLICA (UDELAR)",
+      4,
+      38,
+      34
+    ],
+    [
+      "INTENDENCIA DE RIO NEGRO",
+      6,
+      39,
+      33
+    ],
+    [
+      "ADMINISTRACION NACIONAL DE PUERTOS (ANP)",
+      6,
+      38,
+      32
+    ],
+    [
+      "AGENCIA NACIONAL DE VIVIENDA (ANV)",
+      4,
+      34,
+      30
+    ],
+    [
+      "INSTITUTO NACIONAL DE VITIVINICULTURA (INAVI)",
+      1,
+      31,
+      30
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE FLORIDA",
+      2,
+      31,
+      29
+    ],
+    [
+      "INTENDENCIA DE MONTEVIDEO",
+      9,
+      37,
+      28
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE ARTIGAS",
+      6,
+      33,
+      27
+    ],
+    [
+      "ADMINISTRACION NACIONAL DE USINAS Y TRASMISIONES ELECTRICAS (UTE)",
+      7,
+      33,
+      26
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE DURAZNO",
+      7,
+      33,
+      26
+    ],
+    [
+      "FONDO DE SOLIDARIDAD",
+      5,
+      30,
+      25
+    ],
+    [
+      "INTENDENCIA DE TACUAREMBO",
+      2,
+      27,
+      25
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE RIVERA",
+      4,
+      28,
+      24
+    ],
+    [
+      "MINISTERIO DE DESARROLLO SOCIAL (MIDES)",
+      7,
+      31,
+      24
+    ],
+    [
+      "MINISTERIO DE INDUSTRIA, ENERGIA Y MINERIA (MIEM)",
+      2,
+      26,
+      24
+    ],
+    [
+      "INSTITUTO NACIONAL DE COLONIZACION",
+      5,
+      28,
+      23
+    ],
+    [
+      "INSTITUTO NACIONAL DE EMPLEO Y FORMACION PROFESIONAL (INEFOP)",
+      2,
+      25,
+      23
+    ],
+    [
+      "ADMINISTRACION NACIONAL DE CORREOS (ANC)",
+      3,
+      24,
+      21
+    ],
+    [
+      "INTENDENCIA DE MALDONADO",
+      3,
+      24,
+      21
+    ],
+    [
+      "INTENDENCIA DE ROCHA",
+      5,
+      26,
+      21
+    ],
+    [
+      "MINISTERIO DE GANADERIA, AGRICULTURA Y PESCA (MGAP)",
+      4,
+      25,
+      21
+    ],
+    [
+      "INTENDENCIA DE FLORES",
+      5,
+      25,
+      20
+    ],
+    [
+      "JUNTA DEPARTAMENTAL DE TREINTA Y TRES",
+      7,
+      27,
+      20
+    ],
+    [
+      "INTENDENCIA DE SALTO",
+      6,
+      25,
+      19
+    ],
+    [
+      "TRIBUNAL DE CUENTAS (TC)",
+      2,
+      19,
+      17
+    ],
+    [
+      "MINISTERIO DE TRANSPORTE Y OBRAS PUBLICAS (MTOP)",
+      2,
+      18,
+      16
+    ],
+    [
+      "CAJA DE JUBILACIONES Y PENSIONES DE PROFESIONALES UNIVERSITARIOS",
+      2,
+      17,
+      15
+    ],
+    [
+      "INTENDENCIA DE TREINTA Y TRES",
+      1,
+      16,
+      15
+    ],
+    [
+      "MINISTERIO DE VIVIENDA Y ORDENAMIENTO TERRITORIAL (MVOT)",
+      3,
+      18,
+      15
+    ],
+    [
+      "ADMINISTRACION DE LOS SERVICIOS DE SALUD DEL ESTADO (ASSE)",
+      2,
+      16,
+      14
+    ],
+    [
+      "CAJA DE JUBILACIONES Y PENSIONES BANCARIAS",
+      2,
+      16,
+      14
+    ],
+    [
+      "TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO (TCA)",
+      0,
+      14,
+      14
+    ],
+    [
+      "CORTE ELECTORAL",
+      1,
+      14,
+      13
+    ],
+    [
+      "INTENDENCIA DE LAVALLEJA",
+      1,
+      14,
+      13
+    ],
+    [
+      "INTENDENCIA DE RIVERA",
+      1,
+      13,
+      12
+    ],
+    [
+      "MINISTERIO DE TRABAJO Y SEGURIDAD SOCIAL (MTSS)",
+      6,
+      18,
+      12
+    ],
+    [
+      "OBRAS SANITARIAS DEL ESTADO (OSE)",
+      2,
+      14,
+      12
+    ],
+    [
+      "MINISTERIO DE AMBIENTE",
+      2,
+      13,
+      11
+    ],
+    [
+      "LABORATORIO TECNOLOGICO DEL URUGUAY (LATU)",
+      1,
+      11,
+      10
+    ],
+    [
+      "UNIDAD REGULADORA DE SERVICIOS DE ENERGIA Y AGUA (URSEA)",
+      0,
+      9,
+      9
+    ],
+    [
+      "BANCO HIPOTECARIO DEL URUGUAY (BHU)",
+      2,
+      10,
+      8
+    ],
+    [
+      "COMISION HONORARIA PARA LA LUCHA ANTITUBERCULOSA Y ENFERMEDADES PREVALENTES (CHLAEP)",
+      3,
+      11,
+      8
+    ],
+    [
+      "INTENDENCIA DE DURAZNO",
+      2,
+      10,
+      8
+    ],
+    [
+      "FONDO DE FINANCIAMIENTO Y DESARROLLO SUSTENTABLE DE LA ACTIVIDAD LECHERA (FFDSAL)",
+      1,
+      8,
+      7
+    ],
+    [
+      "INSTITUTO NACIONAL DE LA LECHE (INALE)",
+      0,
+      7,
+      7
+    ],
+    [
+      "INSTITUTO PLAN AGROPECUARIO",
+      0,
+      7,
+      7
+    ],
+    [
+      "MINISTERIO DE TURISMO",
+      1,
+      8,
+      7
+    ],
+    [
+      "CENTRO URUGUAYO DE IMAGENOLOGIA MOLECULAR (CUDIM)",
+      0,
+      6,
+      6
+    ],
+    [
+      "COMISION HONORARIA DE LUCHA CONTRA EL CANCER",
+      2,
+      8,
+      6
+    ],
+    [
+      "COMISION HONORARIA PARA LA SALUD CARDIOVASCULAR",
+      0,
+      6,
+      6
+    ],
+    [
+      "CORPORACION NACIONAL PARA EL DESARROLLO (CND)",
+      1,
+      7,
+      6
+    ],
+    [
+      "FONDO NACIONAL DE MUSICA",
+      2,
+      8,
+      6
+    ],
+    [
+      "INSTITUTO NACIONAL DE INCLUSION SOCIAL ADOLESCENTE (INISA)",
+      1,
+      7,
+      6
+    ],
+    [
+      "INSTITUTO URUGUAYO DE METEOROLOGIA (INUMET)",
+      3,
+      9,
+      6
+    ],
+    [
+      "INTENDENCIA DE PAYSANDU",
+      2,
+      8,
+      6
+    ],
+    [
+      "UNIVERSIDAD TECNOLOGICA DEL URUGUAY (UTEC)",
+      0,
+      6,
+      6
+    ],
+    [
+      "AGENCIA NACIONAL DE INVESTIGACION E INNOVACION (ANII)",
+      1,
+      6,
+      5
+    ],
+    [
+      "CAJA NOTARIAL",
+      1,
+      6,
+      5
+    ],
+    [
+      "CHASSFOSE",
+      1,
+      6,
+      5
+    ],
+    [
+      "INSTITUTO NACIONAL DEL COOPERATIVISMO (INACOOP)",
+      1,
+      6,
+      5
+    ],
+    [
+      "INTENDENCIA DE ARTIGAS",
+      1,
+      6,
+      5
+    ],
+    [
+      "ADMINISTRACION FERROCARILES DEL ESTADO (AFE)",
+      1,
+      5,
+      4
+    ],
+    [
+      "AGENCIA NACIONAL DE DESARROLLO (ANDE)",
+      1,
+      5,
+      4
+    ],
+    [
+      "COLEGIO MEDICO DEL URUGUAY",
+      0,
+      4,
+      4
+    ],
+    [
+      "CORPORACION DE PROTECCION DEL AHORRO BANCARIO (COPAB)",
+      1,
+      5,
+      4
+    ],
+    [
+      "JUNTA DE TRANSPARENCIA Y ETICA PUBLICA (JUTEP)",
+      0,
+      4,
+      4
+    ],
+    [
+      "PARQUE CIENTIFICO Y TECNOLOGICO DE PANDO",
+      1,
+      5,
+      4
+    ],
+    [
+      "ALUR SA",
+      3,
+      0,
+      -3
+    ],
+    [
+      "CENTRO CEIBAL",
+      0,
+      3,
+      3
+    ],
+    [
+      "COMISION NACIONAL HONORARIA DE LA DISCAPACIDAD",
+      0,
+      3,
+      3
+    ],
+    [
+      "FONDO DE CESANTIA Y RETIRO (FOCER)",
+      0,
+      3,
+      3
+    ],
+    [
+      "INSTITUTO NACIONAL DE INVESTIGACION AGROPECUARIA (INIA)",
+      1,
+      4,
+      3
+    ],
+    [
+      "UNIDAD ALIMENTARIA METROPOLITANA (UAM)",
+      0,
+      3,
+      3
+    ],
+    [
+      "ADMINISTRACION DEL MERCADO ELECTRICO (ADME)",
+      0,
+      2,
+      2
+    ],
+    [
+      "CONSEJO DE CAPACITACION PROFESIONAL (COCAP)",
+      1,
+      3,
+      2
+    ],
+    [
+      "DIRECCION NACIONAL DE IMPRESIONES Y PUBLICACIONES OFICIALES (IMPO)",
+      1,
+      3,
+      2
+    ],
+    [
+      "INSTITUTO DE REGULACION Y CONTROL DEL CANNABIS (IRCCA)",
+      1,
+      3,
+      2
+    ],
+    [
+      "INSTITUTO NACIONAL DE CARNES",
+      0,
+      2,
+      2
+    ],
+    [
+      "LSQA",
+      2,
+      0,
+      -2
+    ],
+    [
+      "PODER EJECUTIVO",
+      0,
+      2,
+      2
+    ],
+    [
+      "UNIDAD REGULADORA DE SERVICIOS DE COMUNICACIONES (URSEC)",
+      1,
+      3,
+      2
+    ],
+    [
+      "FONDO NACIONAL DE RECURSOS (FNR)",
+      1,
+      2,
+      1
+    ],
+    [
+      "INSTITUTO NACIONAL DE EVALUACION EDUCATIVA (INEED)",
+      0,
+      1,
+      1
+    ],
+    [
+      "ORGANISMO URUGUAYO DE ACREDITACION",
+      0,
+      1,
+      1
+    ],
+    [
+      "URUGUAY XXI",
+      1,
+      2,
+      1
+    ],
+    [
+      "INSTITUTO NACIONAL DE CALIDAD",
+      1,
+      1,
+      0
+    ],
+    [
+      "INSTITUTO NACIONAL DE SEMILLAS (INASE)",
+      2,
+      2,
+      0
+    ]
+  ],
+  "simulacion": {
+    "calibracion": 2000,
+    "evaluacion": 4000,
+    "umbral": 1.9,
+    "calibracion_metricas": {
+      "tp": 79,
+      "fp": 199,
+      "fn": 88,
+      "tn": 1634,
+      "precision": 0.2841726618705036,
+      "recall": 0.47305389221556887,
+      "f1": 0.3550561797752809
+    },
+    "evaluacion_metricas": {
+      "tp": 142,
+      "fp": 420,
+      "fn": 166,
+      "tn": 3272,
+      "precision": 0.2526690391459075,
+      "recall": 0.461038961038961,
+      "f1": 0.3264367816091954
+    },
+    "curva": [
+      {
+        "umbral": 0.75,
+        "tp": 304,
+        "fp": 3264,
+        "fn": 4,
+        "tn": 428,
+        "precision": 0.08520179372197309,
+        "recall": 0.987012987012987,
+        "f1": 0.1568627450980392
+      },
+      {
+        "umbral": 0.8,
+        "tp": 303,
+        "fp": 3152,
+        "fn": 5,
+        "tn": 540,
+        "precision": 0.08769898697539798,
+        "recall": 0.9837662337662337,
+        "f1": 0.161041722030295
+      },
+      {
+        "umbral": 0.85,
+        "tp": 302,
+        "fp": 3022,
+        "fn": 6,
+        "tn": 670,
+        "precision": 0.09085439229843562,
+        "recall": 0.9805194805194806,
+        "f1": 0.16629955947136563
+      },
+      {
+        "umbral": 0.9,
+        "tp": 298,
+        "fp": 2870,
+        "fn": 10,
+        "tn": 822,
+        "precision": 0.09406565656565656,
+        "recall": 0.9675324675324676,
+        "f1": 0.1714614499424626
+      },
+      {
+        "umbral": 0.95,
+        "tp": 297,
+        "fp": 2710,
+        "fn": 11,
+        "tn": 982,
+        "precision": 0.09876953774526105,
+        "recall": 0.9642857142857143,
+        "f1": 0.17918552036199095
+      },
+      {
+        "umbral": 1.0,
+        "tp": 295,
+        "fp": 2570,
+        "fn": 13,
+        "tn": 1122,
+        "precision": 0.10296684118673648,
+        "recall": 0.9577922077922078,
+        "f1": 0.18594390167034353
+      },
+      {
+        "umbral": 1.05,
+        "tp": 291,
+        "fp": 2439,
+        "fn": 17,
+        "tn": 1253,
+        "precision": 0.10659340659340659,
+        "recall": 0.9448051948051948,
+        "f1": 0.19157340355497038
+      },
+      {
+        "umbral": 1.1,
+        "tp": 284,
+        "fp": 2303,
+        "fn": 24,
+        "tn": 1389,
+        "precision": 0.1097796675686123,
+        "recall": 0.922077922077922,
+        "f1": 0.19620034542314335
+      },
+      {
+        "umbral": 1.15,
+        "tp": 275,
+        "fp": 2146,
+        "fn": 33,
+        "tn": 1546,
+        "precision": 0.11358942585708386,
+        "recall": 0.8928571428571429,
+        "f1": 0.20153902528398682
+      },
+      {
+        "umbral": 1.2,
+        "tp": 266,
+        "fp": 1988,
+        "fn": 42,
+        "tn": 1704,
+        "precision": 0.11801242236024845,
+        "recall": 0.8636363636363636,
+        "f1": 0.20765027322404372
+      },
+      {
+        "umbral": 1.25,
+        "tp": 257,
+        "fp": 1832,
+        "fn": 51,
+        "tn": 1860,
+        "precision": 0.12302537099090474,
+        "recall": 0.8344155844155844,
+        "f1": 0.21443471005423445
+      },
+      {
+        "umbral": 1.3,
+        "tp": 255,
+        "fp": 1688,
+        "fn": 53,
+        "tn": 2004,
+        "precision": 0.1312403499742666,
+        "recall": 0.827922077922078,
+        "f1": 0.22656597067969791
+      },
+      {
+        "umbral": 1.35,
+        "tp": 246,
+        "fp": 1513,
+        "fn": 62,
+        "tn": 2179,
+        "precision": 0.13985218874360433,
+        "recall": 0.7987012987012987,
+        "f1": 0.23802612481857766
+      },
+      {
+        "umbral": 1.4,
+        "tp": 238,
+        "fp": 1369,
+        "fn": 70,
+        "tn": 2323,
+        "precision": 0.14810205351586808,
+        "recall": 0.7727272727272727,
+        "f1": 0.2485639686684073
+      },
+      {
+        "umbral": 1.45,
+        "tp": 232,
+        "fp": 1243,
+        "fn": 76,
+        "tn": 2449,
+        "precision": 0.15728813559322033,
+        "recall": 0.7532467532467533,
+        "f1": 0.26023555804823334
+      },
+      {
+        "umbral": 1.5,
+        "tp": 225,
+        "fp": 1116,
+        "fn": 83,
+        "tn": 2576,
+        "precision": 0.16778523489932887,
+        "recall": 0.7305194805194806,
+        "f1": 0.27289266221952696
+      },
+      {
+        "umbral": 1.55,
+        "tp": 213,
+        "fp": 997,
+        "fn": 95,
+        "tn": 2695,
+        "precision": 0.17603305785123968,
+        "recall": 0.6915584415584416,
+        "f1": 0.28063241106719367
+      },
+      {
+        "umbral": 1.6,
+        "tp": 205,
+        "fp": 881,
+        "fn": 103,
+        "tn": 2811,
+        "precision": 0.1887661141804788,
+        "recall": 0.6655844155844156,
+        "f1": 0.29411764705882354
+      },
+      {
+        "umbral": 1.65,
+        "tp": 196,
+        "fp": 792,
+        "fn": 112,
+        "tn": 2900,
+        "precision": 0.19838056680161945,
+        "recall": 0.6363636363636364,
+        "f1": 0.30246913580246915
+      },
+      {
+        "umbral": 1.7,
+        "tp": 186,
+        "fp": 687,
+        "fn": 122,
+        "tn": 3005,
+        "precision": 0.21305841924398625,
+        "recall": 0.6038961038961039,
+        "f1": 0.31498729889923793
+      },
+      {
+        "umbral": 1.75,
+        "tp": 171,
+        "fp": 613,
+        "fn": 137,
+        "tn": 3079,
+        "precision": 0.2181122448979592,
+        "recall": 0.5551948051948052,
+        "f1": 0.3131868131868132
+      },
+      {
+        "umbral": 1.8,
+        "tp": 158,
+        "fp": 535,
+        "fn": 150,
+        "tn": 3157,
+        "precision": 0.227994227994228,
+        "recall": 0.512987012987013,
+        "f1": 0.3156843156843157
+      },
+      {
+        "umbral": 1.85,
+        "tp": 151,
+        "fp": 468,
+        "fn": 157,
+        "tn": 3224,
+        "precision": 0.24394184168012925,
+        "recall": 0.4902597402597403,
+        "f1": 0.325782092772384
+      },
+      {
+        "umbral": 1.9,
+        "tp": 142,
+        "fp": 420,
+        "fn": 166,
+        "tn": 3272,
+        "precision": 0.2526690391459075,
+        "recall": 0.461038961038961,
+        "f1": 0.3264367816091954
+      },
+      {
+        "umbral": 1.95,
+        "tp": 136,
+        "fp": 376,
+        "fn": 172,
+        "tn": 3316,
+        "precision": 0.265625,
+        "recall": 0.44155844155844154,
+        "f1": 0.33170731707317075
+      },
+      {
+        "umbral": 2.0,
+        "tp": 126,
+        "fp": 324,
+        "fn": 182,
+        "tn": 3368,
+        "precision": 0.28,
+        "recall": 0.4090909090909091,
+        "f1": 0.3324538258575198
+      },
+      {
+        "umbral": 2.05,
+        "tp": 115,
+        "fp": 286,
+        "fn": 193,
+        "tn": 3406,
+        "precision": 0.286783042394015,
+        "recall": 0.37337662337662336,
+        "f1": 0.3244005641748942
+      },
+      {
+        "umbral": 2.1,
+        "tp": 103,
+        "fp": 249,
+        "fn": 205,
+        "tn": 3443,
+        "precision": 0.29261363636363635,
+        "recall": 0.3344155844155844,
+        "f1": 0.31212121212121213
+      },
+      {
+        "umbral": 2.15,
+        "tp": 97,
+        "fp": 216,
+        "fn": 211,
+        "tn": 3476,
+        "precision": 0.30990415335463256,
+        "recall": 0.31493506493506496,
+        "f1": 0.31239935587761675
+      },
+      {
+        "umbral": 2.2,
+        "tp": 82,
+        "fp": 188,
+        "fn": 226,
+        "tn": 3504,
+        "precision": 0.3037037037037037,
+        "recall": 0.2662337662337662,
+        "f1": 0.2837370242214533
+      },
+      {
+        "umbral": 2.25,
+        "tp": 75,
+        "fp": 156,
+        "fn": 233,
+        "tn": 3536,
+        "precision": 0.3246753246753247,
+        "recall": 0.2435064935064935,
+        "f1": 0.2782931354359926
+      },
+      {
+        "umbral": 2.3,
+        "tp": 68,
+        "fp": 129,
+        "fn": 240,
+        "tn": 3563,
+        "precision": 0.34517766497461927,
+        "recall": 0.22077922077922077,
+        "f1": 0.2693069306930693
+      },
+      {
+        "umbral": 2.35,
+        "tp": 61,
+        "fp": 101,
+        "fn": 247,
+        "tn": 3591,
+        "precision": 0.3765432098765432,
+        "recall": 0.19805194805194806,
+        "f1": 0.25957446808510637
+      },
+      {
+        "umbral": 2.4,
+        "tp": 53,
+        "fp": 88,
+        "fn": 255,
+        "tn": 3604,
+        "precision": 0.375886524822695,
+        "recall": 0.17207792207792208,
+        "f1": 0.23608017817371937
+      },
+      {
+        "umbral": 2.45,
+        "tp": 49,
+        "fp": 70,
+        "fn": 259,
+        "tn": 3622,
+        "precision": 0.4117647058823529,
+        "recall": 0.1590909090909091,
+        "f1": 0.22950819672131148
+      },
+      {
+        "umbral": 2.5,
+        "tp": 41,
+        "fp": 61,
+        "fn": 267,
+        "tn": 3631,
+        "precision": 0.4019607843137255,
+        "recall": 0.1331168831168831,
+        "f1": 0.2
+      },
+      {
+        "umbral": 2.55,
+        "tp": 36,
+        "fp": 53,
+        "fn": 272,
+        "tn": 3639,
+        "precision": 0.4044943820224719,
+        "recall": 0.11688311688311688,
+        "f1": 0.181360201511335
+      },
+      {
+        "umbral": 2.6,
+        "tp": 29,
+        "fp": 45,
+        "fn": 279,
+        "tn": 3647,
+        "precision": 0.3918918918918919,
+        "recall": 0.09415584415584416,
+        "f1": 0.1518324607329843
+      },
+      {
+        "umbral": 2.65,
+        "tp": 26,
+        "fp": 37,
+        "fn": 282,
+        "tn": 3655,
+        "precision": 0.4126984126984127,
+        "recall": 0.08441558441558442,
+        "f1": 0.14016172506738545
+      },
+      {
+        "umbral": 2.7,
+        "tp": 24,
+        "fp": 32,
+        "fn": 284,
+        "tn": 3660,
+        "precision": 0.42857142857142855,
+        "recall": 0.07792207792207792,
+        "f1": 0.13186813186813187
+      },
+      {
+        "umbral": 2.75,
+        "tp": 21,
+        "fp": 26,
+        "fn": 287,
+        "tn": 3666,
+        "precision": 0.44680851063829785,
+        "recall": 0.06818181818181818,
+        "f1": 0.11830985915492957
+      },
+      {
+        "umbral": 2.8,
+        "tp": 21,
+        "fp": 22,
+        "fn": 287,
+        "tn": 3670,
+        "precision": 0.4883720930232558,
+        "recall": 0.06818181818181818,
+        "f1": 0.11965811965811966
+      },
+      {
+        "umbral": 2.85,
+        "tp": 18,
+        "fp": 20,
+        "fn": 290,
+        "tn": 3672,
+        "precision": 0.47368421052631576,
+        "recall": 0.05844155844155844,
+        "f1": 0.10404624277456648
+      },
+      {
+        "umbral": 2.9,
+        "tp": 14,
+        "fp": 17,
+        "fn": 294,
+        "tn": 3675,
+        "precision": 0.45161290322580644,
+        "recall": 0.045454545454545456,
+        "f1": 0.08259587020648967
+      },
+      {
+        "umbral": 2.95,
+        "tp": 12,
+        "fp": 13,
+        "fn": 296,
+        "tn": 3679,
+        "precision": 0.48,
+        "recall": 0.03896103896103896,
+        "f1": 0.07207207207207207
+      },
+      {
+        "umbral": 3.0,
+        "tp": 11,
+        "fp": 8,
+        "fn": 297,
+        "tn": 3684,
+        "precision": 0.5789473684210527,
+        "recall": 0.03571428571428571,
+        "f1": 0.0672782874617737
+      }
+    ]
+  }
+}

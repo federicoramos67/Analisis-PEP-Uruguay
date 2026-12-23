@@ -3,11 +3,12 @@ import argparse,sys,subprocess,zipfile,time,hashlib,json,tempfile,platform
 from datetime import datetime
 from analizar import ROOT, URL, build, fetch, simulate
 
-FILES=['analizar.py','test_app.py','README.md','README.en.md','panel.html','pyproject.toml','muestra.json','ejecutar.py','LICENSE','resumen.png']
+FILES=['analizar.py','test_app.py','README.md','README.en.md','panel.html','pyproject.toml','muestra.json','ejecutar.py','LICENSE']
 
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--actualizar',action='store_true')
+    parser.add_argument('--avanzado',action='store_true')
     args=parser.parse_args()
     start=time.perf_counter()
     marks={}
@@ -37,8 +38,17 @@ def main():
         if z.testzip(): raise ValueError('ZIP dañado')
         z.extractall(tmp)
         test(Path(tmp))
-        subprocess.run([sys.executable,'-I','-B','analizar.py'],cwd=tmp,check=True,stdout=subprocess.PIPE)
+        subprocess.run([sys.executable,'-B','-c', 'from analizar import build; import json; from pathlib import Path; build(json.loads(Path("indicadores.json").read_text(encoding="utf8")),Path("repeticion"))'],cwd=tmp,check=True)
+        for name in ['index.html','indicadores.json']:
+            if (Path(tmp)/name).read_bytes() != (Path(tmp)/'repeticion'/name).read_bytes():
+                raise ValueError('Reproducción no idéntica: '+name)
     tick('paquete_y_repeticion')
+    if args.avanzado:
+        subprocess.run([sys.executable,'-B','-m','unittest','discover','-s',str(ROOT)],cwd=ROOT,check=True)
+        extra=dest/'avanzado'
+        subprocess.run([sys.executable,str(ROOT/'avanzado.py'),'--datos',str(dest/'indicadores.json'),'--salida',str(extra)],check=True)
+        subprocess.run([sys.executable,str(ROOT/'publicar.py'),str(extra)],check=True)
+        tick('sql_e_informe')
     report=dict(python=platform.python_version(),segundos=marks,total_s=round(time.perf_counter()-start,4),
                 filas=data['filas'],origen='descarga' if args.actualizar else 'agregado local',
                 sha256_zip=hashlib.sha256(package.read_bytes()).hexdigest(),bytes_zip=package.stat().st_size)

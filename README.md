@@ -6,6 +6,24 @@
 
 ![Resumen de la distribución institucional](resumen.png)
 
+## Entregables del laboratorio avanzado
+
+- [Análisis institucional y simulación](analisis.html) · [Informe ejecutivo](informe.pdf) · [Demo audiovisual](demo.mp4).
+- [Archivo histórico agregado](historico.json) y [resultados completos](analisis.json).
+- DuckDB: tabla de conteos agregados, siete familias por reglas textuales; 938 filas quedan sin clasificar. No es una taxonomía jurídica.
+- Archivo histórico: 857 filas, commit del 31/12/2025, no fecha oficial de corte. La diferencia de 4.738 filas no acredita un cambio temporal real.
+- Simulación independiente: 2.000 observaciones de calibración y 4.000 de evaluación, semillas 412 y 413. Umbral 1,90 seleccionado por F1 en calibración; precisión 25,3 %, sensibilidad 46,1 %, falsas alertas 420 y omisiones 166. Los resultados son exclusivamente ficticios.
+- Pruebas automatizadas: 17 casos; el ZIP básico vuelve a producir exactamente sus propios indicadores y HTML. La imagen superior es del agregado base guardado, no una vista actualizada automáticamente.
+
+Para reproducir el laboratorio avanzado (Python 3.12):
+
+    uv venv --python 3.12
+    uv pip install -r requirements-avanzado.txt
+    uv run --no-project python ejecutar.py --avanzado
+    uv run --no-project python -m unittest discover -v
+
+El video opcional se regenera con Python/Pillow, FFmpeg y Arial en Windows: python video.py RUTA_DE_LA_CARPETA_AVANZADO. Las etiquetas nuevas se rechazan hasta revisión manual para evitar publicar campos inesperados. El ZIP básico no incluye el laboratorio avanzado: este queda en su subcarpeta de resultados.
+
 ## Hallazgo principal
 
 El Poder Judicial (623 filas), el Poder Legislativo (424) y la Fiscalía General de la Nación (405) reúnen **1.452 de 5.595 registros, el 25,95 %** del corte del 10 de diciembre de 2026. El Correo figura en 24 registros. El denominador es el total de filas del listado nacional. Para calcular el porcentaje de funcionarios PEP dentro de cada organismo harían falta además sus plantillas de personal.
@@ -26,7 +44,7 @@ Descargá el repositorio y abrí index.html en un navegador. Funciona localmente
 | Etiquetas de organismo | 124 | Se convierten a mayúsculas y se unifican espacios. |
 | Etiquetas tras la agrupación opcional | 123 | Solo se corrige la variante «SEGRIDAD» del MTSS. No se ha validado un catálogo único de entidades. |
 
-La condición de PEP no indica actividad ilícita. No se estima la edad por cédula, no se asignan niveles de riesgo individual y no se vinculan personas con transacciones. Los campos de identificación se procesan en memoria para control de calidad. Solo se distribuyen agregados en esta versión. Revisá siempre las etiquetas antes de difundir una descarga nueva.
+La condición de PEP no indica actividad ilícita. No se estima la edad por cédula, no se asignan niveles de riesgo individual y no se vinculan personas con transacciones. Los campos de identificación se procesan en memoria para control de calidad. Solo se distribuyen agregados en esta versión. Las etiquetas desconocidas bloquean la descarga exportable hasta revisión manual.
 
 ## Reproducción y comparación
 
@@ -42,7 +60,7 @@ Para comparar con un corte posterior del mismo recurso ejecutá lo siguiente cua
 
     python analizar.py --actualizar --anterior muestra.json
 
-La columna de cambio muestra diferencias de conteo por etiqueta. Altas, bajas, reclasificación y cambios de cobertura pueden producir el mismo saldo. El archivo histórico de 857 filas carece de fecha de corte confirmada y queda fuera de la comparación.
+La columna de cambio muestra diferencias de conteo por etiqueta. Altas, bajas, reclasificación y cambios de cobertura pueden producir el mismo saldo. El tablero principal solo compara cortes fechados del mismo recurso. El laboratorio avanzado compara por separado el archivo histórico de 857 filas, cuya fecha de corte oficial no está confirmada.
 
 ## Laboratorio de alertas independiente
 
