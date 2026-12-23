@@ -1,12 +1,14 @@
-# PEP Uruguay | Análisis de datos públicos
+# Personas políticamente expuestas | Uruguay en datos
 
-**Exposición institucional y remuneraciones públicas** · [Federico Ramos](https://github.com/federicoramos67)
+**¿Qué cargos aparecen en el listado oficial y qué sabemos de sus remuneraciones?** · [Federico Ramos](https://github.com/federicoramos67)
 
 [**Tablero interactivo**](https://federicoramos67.github.io/Analisis-PEP-Uruguay/) · [Informe ejecutivo (PDF)](informe.pdf) · [English](README.en.md)
 
 ![Resumen: 5.595 registros oficiales, 2.215 caracterizados, 39,6 % de cobertura documental](assets/resumen-ejecutivo.png)
 
 ## Hallazgos
+
+De 5.595 registros, 1.043 tienen una referencia salarial asociada al cargo y 1.172 cuentan con un régimen honorario documentado. En los demás casos no se pudo establecer una referencia. Los datos permiten entender la estructura de los cargos, no conocer las cuentas bancarias de quienes los ocupan.
 
 ![Distribución funcional: 55,4 % de los registros en dirección institucional y autoridades territoriales](assets/distribucion-funcional.png)
 
@@ -37,3 +39,5 @@ python -m unittest test_exposicion -v
 ```
 
 Los gráficos publicados se regeneran con Pillow desde `exposicion.json`; detalles en la [documentación](docs/metodologia.md).
+
+Proyecto de análisis exploratorio de **Uruguay en datos**, realizado con Python y apoyo de IA. Interés profesional: transparencia pública y prevención de delitos financieros. [Otros estudios](https://github.com/federicoramos67/Financial-Crime-Analytics-Uruguay).
